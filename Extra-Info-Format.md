@@ -26,10 +26,13 @@ n       byte[nn]  extra info subsection
 The order of subsections is undetermined. Currently known and supported subsection signatures are:
 
 * HEX
-* AAA
-* E
 * VAR
 * FLAG
+* SRC
+* _AAA_*
+* _E_*
+
+\* deprecated
 
 ### HEX Subsection
 Keeps information about [HEX..END](https://docs.sannybuilder.com/coding/hex..end) structs used in the script. Each record contains the starting offset of the struct in the code and its size.
