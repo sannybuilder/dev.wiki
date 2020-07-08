@@ -64,7 +64,7 @@ OFFSET  TYPE        DESCRIPTION
 Variable:
 OFFSET  TYPE      DESCRIPTION
 0000    CHAR[n]   a null-terminated variable name literal
-0004    DWORD     variable index
+n       DWORD     variable index
 ```
 
 ### Flag Subsection
