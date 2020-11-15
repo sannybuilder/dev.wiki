@@ -193,7 +193,7 @@
 | 00BE | CLEAR_PRINTS | Text.Clear
 | 00BF | GET_TIME_OF_DAY | Clock.TimeOfDay | getter
 | 00C0 | SET_TIME_OF_DAY | Clock.TimeOfDay | setter
-| 00C1 | GET_MINUTES_TO_TIME_OF_DAY | Clock.MinutesToTimeOfDay | getter
+| 00C1 | GET_MINUTES_TO_TIME_OF_DAY | Clock.GetMinutesToTimeOfDay
 | 00C2 | IS_POINT_ON_SCREEN | Camera.IsPointOnScreen
 | 00C3 | DEBUG_ON | | nop
 | 00C4 | DEBUG_OFF | | nop
@@ -226,7 +226,7 @@
 | 00DF | IS_CHAR_IN_ANY_CAR | Char.IsInAnyCar
 | 00E0 | IS_PLAYER_IN_ANY_CAR | Player.IsInAnyCar
 | 00E1 | IS_BUTTON_PRESSED | Pad.IsButtonPressed
-| 00E2 | GET_PAD_STATE | Pad.State | getter
+| 00E2 | GET_PAD_STATE | Pad.GetState
 | 00E3 | LOCATE_PLAYER_ANY_MEANS_2D | Player.LocateAnyMeans2d
 | 00E4 | LOCATE_PLAYER_ON_FOOT_2D | Player.LocateOnFoot2d
 | 00E5 | LOCATE_PLAYER_IN_CAR_2D | Player.LocateInCarFoot2d
@@ -265,9 +265,9 @@
 | 0106 | LOCATE_CHAR_IN_CAR_CHAR_3D |
 | 0107 | CREATE_OBJECT | Object.Create | constructor
 | 0108 | DELETE_OBJECT | Object.Delete | destructor
-| 0109 | ADD_SCORE | Player.AddScore / Player.Money
-| 010A | IS_SCORE_GREATER | Player.IsScoreGreater / Player.Money | 
-| 010B | STORE_SCORE | Player.Money | Player.Score | getter
+| 0109 | ADD_SCORE | Player.AddScore
+| 010A | IS_SCORE_GREATER | Player.IsScoreGreater | 
+| 010B | STORE_SCORE | Player.Score | getter
 | 010C | GIVE_REMOTE_CONTROLLED_CAR_TO_PLAYER | 
 | 010D | ALTER_WANTED_LEVEL | Player.AlterWantedLevel
 | 010E | ALTER_WANTED_LEVEL_NO_DROP | Player.AlterWantedLevelNoDrop
