@@ -1,6 +1,6 @@
 |Opcode | Command Name | Class | Modifier
 |-------|--------------|-------|---------|
-| 0000 | NOP | -
+| 0000 | NOP | | nop
 | 0001 | WAIT | keyword
 | 0002 | GOTO | keyword
 | 0003 | SHAKE_CAM | Camera.Shake | static
@@ -82,12 +82,12 @@
 | 004F | START_NEW_SCRIPT |
 | 0050 | GOSUB | keyword
 | 0051 | RETURN | keyword
-| 0052 | LINE |
+| 0052 | LINE | | nop
 | 0053 | CREATE_PLAYER |  Player.Create | constructor
 | 0054 | GET_PLAYER_COORDINATES | Player.Pos | getter
 | 0055 | SET_PLAYER_COORDINATES | Player.Pos | setter
-| 0056 | IS_PLAYER_IN_AREA_2D | Player.IsInArea2D
-| 0057 | IS_PLAYER_IN_AREA_3D | Player.IsInArea3D
+| 0056 | IS_PLAYER_IN_AREA_2D | Player.IsInArea2d
+| 0057 | IS_PLAYER_IN_AREA_3D | Player.IsInArea3d
 | 0058 | ADD_INT_VAR_TO_INT_VAR | built-in
 | 0059 | ADD_FLOAT_VAR_TO_FLOAT_VAR | built-in
 | 005A | ADD_INT_LVAR_TO_INT_LVAR | built-in
@@ -156,81 +156,83 @@
 | 0099 | GENERATE_RANDOM_INT | built-in
 | 009A | CREATE_CHAR | Char.Create | constructor
 | 009B | DELETE_CHAR | Char.Delete | destructor
-| 009C | CHAR_WANDER_DIR |
-| 009D | CHAR_WANDER_RANGE |
-| 009E | CHAR_FOLLOW_PATH |
-| 009F | CHAR_SET_IDLE |
-| 00A0 | GET_CHAR_COORDINATES |
-| 00A1 | SET_CHAR_COORDINATES |
-| 00A2 | IS_CHAR_STILL_ALIVE |
-| 00A3 | IS_CHAR_IN_AREA_2D |
-| 00A4 | IS_CHAR_IN_AREA_3D |
-| 00A5 | CREATE_CAR |
-| 00A6 | DELETE_CAR |
-| 00A7 | CAR_GOTO_COORDINATES |
-| 00A8 | CAR_WANDER_RANDOMLY |
-| 00A9 | CAR_SET_IDLE |
-| 00AA | GET_CAR_COORDINATES |
-| 00AB | SET_CAR_COORDINATES |
-| 00AC | IS_CAR_STILL_ALIVE |
-| 00AD | SET_CAR_CRUISE_SPEED |
-| 00AE | SET_CAR_DRIVING_STYLE |
-| 00AF | SET_CAR_MISSION |
-| 00B0 | IS_CAR_IN_AREA_2D |
-| 00B1 | IS_CAR_IN_AREA_3D |
-| 00B2 | SPECIAL_0 |
-| 00B3 | SPECIAL_1 |
-| 00B4 | SPECIAL_2 |
-| 00B5 | SPECIAL_3 |
-| 00B6 | SPECIAL_4 |
-| 00B7 | SPECIAL_5 |
-| 00B8 | SPECIAL_6 |
-| 00B9 | SPECIAL_7 |
-| 00BA | PRINT_BIG |
-| 00BB | PRINT |
-| 00BC | PRINT_NOW |
-| 00BD | PRINT_SOON |
-| 00BE | CLEAR_PRINTS |
-| 00BF | GET_TIME_OF_DAY |
-| 00C0 | SET_TIME_OF_DAY |
-| 00C1 | GET_MINUTES_TO_TIME_OF_DAY |
-| 00C2 | IS_POINT_ON_SCREEN |
-| 00C3 | DEBUG_ON |
-| 00C4 | DEBUG_OFF |
-| 00C5 | RETURN_TRUE |
-| 00C6 | RETURN_FALSE |
-| 00C7 | VAR_INT |
-| 00C8 | VAR_FLOAT |
-| 00C9 | LVAR_INT |
-| 00CA | LVAR_FLOAT |
-00CB| ={ | 00CC || =} | | | 00CD | REPEAT |
-| 00CE | ENDREPEAT |
-| 00CF | IF |
-| 00D0 | IFNOT |
-| 00D1 | ELSE |
-| 00D2 | ENDIF |
-| 00D3 | WHILE |
-| 00D4 | WHILENOT |
-| 00D5 | ENDWHILE |
-| 00D6 | IF |
+| 009C | CHAR_WANDER_DIR | Char.WanderDir
+| 009D | CHAR_WANDER_RANGE | Char.WanderRange
+| 009E | CHAR_FOLLOW_PATH | Char.FollowPath
+| 009F | CHAR_SET_IDLE | Char.SetIdle
+| 00A0 | GET_CHAR_COORDINATES | Char.Pos | getter
+| 00A1 | SET_CHAR_COORDINATES | Char.Pos | setter
+| 00A2 | IS_CHAR_STILL_ALIVE | Char.IsStillAlive
+| 00A3 | IS_CHAR_IN_AREA_2D | Char.IsInArea2d
+| 00A4 | IS_CHAR_IN_AREA_3D | Char.IsInArea3d
+| 00A5 | CREATE_CAR | Car.Create | constructor
+| 00A6 | DELETE_CAR | Car.Delete | destructor
+| 00A7 | CAR_GOTO_COORDINATES | Car.Goto
+| 00A8 | CAR_WANDER_RANDOMLY | Car.WanderRandomly
+| 00A9 | CAR_SET_IDLE | Car.SetIdle
+| 00AA | GET_CAR_COORDINATES | Car.Pos | getter
+| 00AB | SET_CAR_COORDINATES | Car.Pos | setter
+| 00AC | IS_CAR_STILL_ALIVE | Car.IsStillAlive
+| 00AD | SET_CAR_CRUISE_SPEED | Car.SetCruiseSpeed
+| 00AE | SET_CAR_DRIVING_STYLE | Car.SetDrivingStyle
+| 00AF | SET_CAR_MISSION | Car.SetMission
+| 00B0 | IS_CAR_IN_AREA_2D | Car.IsInArea2d
+| 00B1 | IS_CAR_IN_AREA_3D | Car.IsInArea3d
+| 00B2 | SPECIAL_0 | | nop
+| 00B3 | SPECIAL_1 | | nop
+| 00B4 | SPECIAL_2 | | nop
+| 00B5 | SPECIAL_3 | | nop
+| 00B6 | SPECIAL_4 | | nop
+| 00B7 | SPECIAL_5 | | nop
+| 00B8 | SPECIAL_6 | | nop
+| 00B9 | SPECIAL_7 | | nop
+| 00BA | PRINT_BIG | Text.PrintBig
+| 00BB | PRINT | Text.Print
+| 00BC | PRINT_NOW | Text.PrintNow
+| 00BD | PRINT_SOON | Text.PrintSoon
+| 00BE | CLEAR_PRINTS | Text.Clear
+| 00BF | GET_TIME_OF_DAY | Clock.TimeOfDay | getter
+| 00C0 | SET_TIME_OF_DAY | Clock.TimeOfDay | setter
+| 00C1 | GET_MINUTES_TO_TIME_OF_DAY | Clock.MinutesToTimeOfDay | getter
+| 00C2 | IS_POINT_ON_SCREEN | Camera.IsPointOnScreen
+| 00C3 | DEBUG_ON | | nop
+| 00C4 | DEBUG_OFF | | nop
+| 00C5 | RETURN_TRUE | | nop
+| 00C6 | RETURN_FALSE | | nop
+| 00C7 | VAR_INT | | nop
+| 00C8 | VAR_FLOAT | | nop
+| 00C9 | LVAR_INT | | nop
+| 00CA | LVAR_FLOAT | | nop
+| 00CB | { | | nop
+| 00CC | } | | nop
+| 00CD | REPEAT | | nop
+| 00CE | ENDREPEAT | | nop
+| 00CF | IF | | nop
+| 00D0 | IFNOT | | nop
+| 00D1 | ELSE | | nop
+| 00D2 | ENDIF | | nop
+| 00D3 | WHILE | | nop
+| 00D4 | WHILENOT | | nop
+| 00D5 | ENDWHILE | | nop
+| 00D6 | IF | keyword
 | 00D7 | LAUNCH_MISSION |
 | 00D8 | MISSION_HAS_FINISHED |
-| 00D9 | STORE_CAR_CHAR_IS_IN |
+| 00D9 | STORE_CAR_CHAR_IS_IN | 
 | 00DA | STORE_CAR_PLAYER_IS_IN |
-| 00DB | IS_CHAR_IN_CAR |
-| 00DC | IS_PLAYER_IN_CAR |
-| 00DD | IS_CHAR_IN_MODEL |
-| 00DE | IS_PLAYER_IN_MODEL |
-| 00DF | IS_CHAR_IN_ANY_CAR |
-| 00E0 | IS_PLAYER_IN_ANY_CAR |
-| 00E1 | IS_BUTTON_PRESSED |
-| 00E2 | GET_PAD_STATE |
-| 00E3 | LOCATE_PLAYER_ANY_MEANS_2D |
-| 00E4 | LOCATE_PLAYER_ON_FOOT_2D |
-| 00E5 | LOCATE_PLAYER_IN_CAR_2D |
-| 00E6 | LOCATE_STOPPED_PLAYER_ANY_MEANS_2D |
-| 00E7 | LOCATE_STOPPED_PLAYER_ON_FOOT_2D |
-| 00E8 | LOCATE_STOPPED_PLAYER_IN_CAR_2D |
+| 00DB | IS_CHAR_IN_CAR | Char.IsInCar
+| 00DC | IS_PLAYER_IN_CAR | Player.IsInCar
+| 00DD | IS_CHAR_IN_MODEL | Char.IsInModel
+| 00DE | IS_PLAYER_IN_MODEL | Player.IsInModel
+| 00DF | IS_CHAR_IN_ANY_CAR | Char.IsInAnyCar
+| 00E0 | IS_PLAYER_IN_ANY_CAR | Player.IsInAnyCar
+| 00E1 | IS_BUTTON_PRESSED | Pad.IsButtonPressed
+| 00E2 | GET_PAD_STATE | Pad.State | getter
+| 00E3 | LOCATE_PLAYER_ANY_MEANS_2D | Player.LocateAnyMeans2d
+| 00E4 | LOCATE_PLAYER_ON_FOOT_2D | Player.LocateOnFoot2d
+| 00E5 | LOCATE_PLAYER_IN_CAR_2D | Player.LocateInCarFoot2d
+| 00E6 | LOCATE_STOPPED_PLAYER_ANY_MEANS_2D | Player.LocateStoppedAnyMeans2d
+| 00E7 | LOCATE_STOPPED_PLAYER_ON_FOOT_2D | Player.LocateStoppedOnFoot2d
+| 00E8 | LOCATE_STOPPED_PLAYER_IN_CAR_2D | Player.LocateStoppedInCar2d
 | 00E9 | LOCATE_PLAYER_ANY_MEANS_CHAR_2D |
 | 00EA | LOCATE_PLAYER_ON_FOOT_CHAR_2D |
 | 00EB | LOCATE_PLAYER_IN_CAR_CHAR_2D |
@@ -261,21 +263,21 @@
 | 0104 | LOCATE_CHAR_ANY_MEANS_CHAR_3D |
 | 0105 | LOCATE_CHAR_ON_FOOT_CHAR_3D |
 | 0106 | LOCATE_CHAR_IN_CAR_CHAR_3D |
-| 0107 | CREATE_OBJECT |
-| 0108 | DELETE_OBJECT |
-| 0109 | ADD_SCORE |
-| 010A | IS_SCORE_GREATER |
-| 010B | STORE_SCORE |
-| 010C | GIVE_REMOTE_CONTROLLED_CAR_TO_PLAYER |
-| 010D | ALTER_WANTED_LEVEL |
-| 010E | ALTER_WANTED_LEVEL_NO_DROP |
-| 010F | IS_WANTED_LEVEL_GREATER |
-| 0110 | CLEAR_WANTED_LEVEL |
-| 0111 | SET_DEATHARREST_STATE |
+| 0107 | CREATE_OBJECT | Object.Create | constructor
+| 0108 | DELETE_OBJECT | Object.Delete | destructor
+| 0109 | ADD_SCORE | Player.AddScore / Player.Money
+| 010A | IS_SCORE_GREATER | Player.IsScoreGreater / Player.Money | 
+| 010B | STORE_SCORE | Player.Money | Player.Score | getter
+| 010C | GIVE_REMOTE_CONTROLLED_CAR_TO_PLAYER | 
+| 010D | ALTER_WANTED_LEVEL | Player.AlterWantedLevel
+| 010E | ALTER_WANTED_LEVEL_NO_DROP | Player.AlterWantedLevelNoDrop
+| 010F | IS_WANTED_LEVEL_GREATER | Player.IsWantedLevelGreater
+| 0110 | CLEAR_WANTED_LEVEL | Player.ClearWantedLevel
+| 0111 | SET_DEATHARREST_STATE | 
 | 0112 | HAS_DEATHARREST_BEEN_EXECUTED |
-| 0113 | ADD_AMMO_TO_PLAYER |
-| 0114 | ADD_AMMO_TO_CHAR |
-| 0115 | ADD_AMMO_TO_CAR |
+| 0113 | ADD_AMMO_TO_PLAYER | Player.AddAmmo
+| 0114 | ADD_AMMO_TO_CHAR | Char.AddAmmo
+| 0115 | ADD_AMMO_TO_CAR | Car.AddAmmo
 | 0116 | IS_PLAYER_STILL_ALIVE |
 | 0117 | IS_PLAYER_DEAD |
 | 0118 | IS_CHAR_DEAD |
