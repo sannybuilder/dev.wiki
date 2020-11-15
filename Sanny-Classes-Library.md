@@ -1,8 +1,8 @@
 |Opcode | Command Name | Class | Modifier
 |-------|--------------|-------|---------|
 | 0000 | NOP | -
-| 0001 | WAIT | -
-| 0002 | GOTO | -
+| 0001 | WAIT | keyword
+| 0002 | GOTO | keyword
 | 0003 | SHAKE_CAM | Camera.Shake | static
 | 0004 | SET_VAR_INT | built-in
 | 0005 | SET_VAR_FLOAT | built-in
