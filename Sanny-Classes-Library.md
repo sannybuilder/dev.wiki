@@ -217,8 +217,8 @@
 | 00D6 | IF | keyword
 | 00D7 | LAUNCH_MISSION | keyword
 | 00D8 | MISSION_HAS_FINISHED | keyword
-| 00D9 | STORE_CAR_CHAR_IS_IN | 
-| 00DA | STORE_CAR_PLAYER_IS_IN |
+| 00D9 | STORE_CAR_CHAR_IS_IN | Char.MissionCar | getter
+| 00DA | STORE_CAR_PLAYER_IS_IN | Player.MissionCar | getter
 | 00DB | IS_CHAR_IN_CAR | Char.IsInCar
 | 00DC | IS_PLAYER_IN_CAR | Player.IsInCar
 | 00DD | IS_CHAR_IN_MODEL | Char.IsInModel
