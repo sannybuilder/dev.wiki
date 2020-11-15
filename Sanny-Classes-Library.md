@@ -332,69 +332,69 @@
 | 0149 | IS_CAR_CRUSHED | Car.IsCrushed
 | 014A | CREATE_GANG_CAR | | nop
 | 014B | CREATE_CAR_GENERATOR | CarGenerator.Create | constructor
-| 014C | SWITCH_CAR_GENERATOR | | CarGenerator.Switch
+| 014C | SWITCH_CAR_GENERATOR | CarGenerator.Switch
 | 014D | ADD_PAGER_MESSAGE | Pager.AddMessage | static
 | 014E | DISPLAY_ONSCREEN_TIMER | Screen.DisplayTimer | static
 | 014F | CLEAR_ONSCREEN_TIMER | Screen.ClearTimer | static
 | 0150 | DISPLAY_ONSCREEN_COUNTER | Screen.DisplayCounter | static
 | 0151 | CLEAR_ONSCREEN_COUNTER | Screen.ClearCounter | static
-| 0152 | SET_ZONE_CAR_INFO |
-| 0153 | IS_CHAR_IN_GANG_ZONE |
-| 0154 | IS_CHAR_IN_ZONE |
-| 0155 | SET_CAR_DENSITY |
-| 0156 | SET_PED_DENSITY |
-| 0157 | POINT_CAMERA_AT_PLAYER |
-| 0158 | POINT_CAMERA_AT_CAR |
-| 0159 | POINT_CAMERA_AT_CHAR |
-| 015A | RESTORE_CAMERA |
-| 015B | SHAKE_PAD |
-| 015C | SET_ZONE_PED_INFO |
-| 015D | SET_TIME_SCALE |
-| 015E | IS_CAR_IN_AIR |
-| 015F | SET_FIXED_CAMERA_POSITION |
-| 0160 | POINT_CAMERA_AT_POINT |
-| 0161 | ADD_BLIP_FOR_CAR_OLD |
-| 0162 | ADD_BLIP_FOR_CHAR_OLD |
-| 0163 | ADD_BLIP_FOR_OBJECT_OLD |
-| 0164 | REMOVE_BLIP |
-| 0165 | CHANGE_BLIP_COLOUR |
-| 0166 | DIM_BLIP |
-| 0167 | ADD_BLIP_FOR_COORD_OLD |
-| 0168 | CHANGE_BLIP_SCALE |
-| 0169 | SET_FADING_COLOUR |
-| 016A | DO_FADE |
-| 016B | GET_FADING_STATUS |
-| 016C | ADD_HOSPITAL_RESTART |
-| 016D | ADD_POLICE_RESTART |
-| 016E | OVERRIDE_NEXT_RESTART |
+| 0152 | SET_ZONE_CAR_INFO | Zone.SetCarInfo | static
+| 0153 | IS_CHAR_IN_GANG_ZONE | | nop
+| 0154 | IS_CHAR_IN_ZONE | Char.IsInZone
+| 0155 | SET_CAR_DENSITY | Zone.SetCarDensity | static
+| 0156 | SET_PED_DENSITY | Zone.SetPedDensity | static
+| 0157 | POINT_CAMERA_AT_PLAYER | Camera.PointAtPlayer | static
+| 0158 | POINT_CAMERA_AT_CAR | Camera.PointAtCar | static
+| 0159 | POINT_CAMERA_AT_CHAR | Camera.PointAtChar | static
+| 015A | RESTORE_CAMERA | Camera.Restore | static
+| 015B | SHAKE_PAD | Pad.Shake | static
+| 015C | SET_ZONE_PED_INFO | Zone.SetPedInfo | static
+| 015D | SET_TIME_SCALE | Clock.SetTimeScale | static
+| 015E | IS_CAR_IN_AIR | Car.IsInAir
+| 015F | SET_FIXED_CAMERA_POSITION | Camera.SetFixedPosition | static
+| 0160 | POINT_CAMERA_AT_POINT | Camera.PointAtPoint | static
+| 0161 | ADD_BLIP_FOR_CAR_OLD | Blip.AddForCarOld | constructor
+| 0162 | ADD_BLIP_FOR_CHAR_OLD | Blip.AddForCharOld | constructor
+| 0163 | ADD_BLIP_FOR_OBJECT_OLD | Blip.AddForObjectOld | constructor
+| 0164 | REMOVE_BLIP | Blip.Remove
+| 0165 | CHANGE_BLIP_COLOUR | Blip.ChangeColour
+| 0166 | DIM_BLIP | Blip.Dim
+| 0167 | ADD_BLIP_FOR_COORD_OLD | Blip.AddForCoordOld | constructor
+| 0168 | CHANGE_BLIP_SCALE | Blip.ChangeScale
+| 0169 | SET_FADING_COLOUR | Camera.SetFadingColour | static
+| 016A | DO_FADE | Camera.DoFade | static
+| 016B | GET_FADING_STATUS | Camera.GetFadingStatus | static
+| 016C | ADD_HOSPITAL_RESTART | Restart.AddHospitalRestart | static
+| 016D | ADD_POLICE_RESTART | Restart.AddPoliceRestart | static
+| 016E | OVERRIDE_NEXT_RESTART | Restart.OverrideNextRestart | static
 | 016F | DRAW_SHADOW |
-| 0170 | GET_PLAYER_HEADING |
-| 0171 | SET_PLAYER_HEADING |
-| 0172 | GET_CHAR_HEADING |
-| 0173 | SET_CHAR_HEADING |
-| 0174 | GET_CAR_HEADING |
-| 0175 | SET_CAR_HEADING |
-| 0176 | GET_OBJECT_HEADING |
-| 0177 | SET_OBJECT_HEADING |
-| 0178 | IS_PLAYER_TOUCHING_OBJECT |
-| 0179 | IS_CHAR_TOUCHING_OBJECT |
-| 017A | SET_PLAYER_AMMO |
-| 017B | SET_CHAR_AMMO |
-| 017C | SET_CAR_AMMO |
-| 017D | LOAD_CAMERA_SPLINE |
-| 017E | MOVE_CAMERA_ALONG_SPLINE |
-| 017F | GET_CAMERA_POSITION_ALONG_SPLINE |
-| 0180 | DECLARE_MISSION_FLAG |
-| 0181 | DECLARE_MISSION_FLAG_FOR_CONTACT |
-| 0182 | DECLARE_BASE_BRIEF_ID_FOR_CONTACT |
-| 0183 | IS_PLAYER_HEALTH_GREATER |
-| 0184 | IS_CHAR_HEALTH_GREATER |
-| 0185 | IS_CAR_HEALTH_GREATER |
-| 0186 | ADD_BLIP_FOR_CAR |
-| 0187 | ADD_BLIP_FOR_CHAR |
-| 0188 | ADD_BLIP_FOR_OBJECT |
-| 0189 | ADD_BLIP_FOR_CONTACT_POINT |
-| 018A | ADD_BLIP_FOR_COORD |
+| 0170 | GET_PLAYER_HEADING | Player.Heading | getter
+| 0171 | SET_PLAYER_HEADING | Player.Heading | setter
+| 0172 | GET_CHAR_HEADING | Char.Heading | getter
+| 0173 | SET_CHAR_HEADING | Char.Heading | setter
+| 0174 | GET_CAR_HEADING | Car.Heading | getter
+| 0175 | SET_CAR_HEADING | Car.Heading | setter
+| 0176 | GET_OBJECT_HEADING | Object.Heading | getter
+| 0177 | SET_OBJECT_HEADING | Object.Heading | setter
+| 0178 | IS_PLAYER_TOUCHING_OBJECT | Player.IsTouchingObject 
+| 0179 | IS_CHAR_TOUCHING_OBJECT | Char.IsTouchingObject
+| 017A | SET_PLAYER_AMMO | Player.SetAmmo
+| 017B | SET_CHAR_AMMO | Char.SetAmmo
+| 017C | SET_CAR_AMMO | | nop
+| 017D | LOAD_CAMERA_SPLINE | | nop
+| 017E | MOVE_CAMERA_ALONG_SPLINE | | nop
+| 017F | GET_CAMERA_POSITION_ALONG_SPLINE | | nop
+| 0180 | DECLARE_MISSION_FLAG | keyword
+| 0181 | DECLARE_MISSION_FLAG_FOR_CONTACT | keyword
+| 0182 | DECLARE_BASE_BRIEF_ID_FOR_CONTACT | keyword
+| 0183 | IS_PLAYER_HEALTH_GREATER | Player.IsHealthGreater
+| 0184 | IS_CHAR_HEALTH_GREATER | Char.IsHealthGreater
+| 0185 | IS_CAR_HEALTH_GREATER | Car.IsHealthGreater
+| 0186 | ADD_BLIP_FOR_CAR | Blip.AddForCar | constructor
+| 0187 | ADD_BLIP_FOR_CHAR | Blip.AddForChar | constructor
+| 0188 | ADD_BLIP_FOR_OBJECT | Blip.AddForObject | constructor
+| 0189 | ADD_BLIP_FOR_CONTACT_POINT | Blip.AddForContactPoint | constructor
+| 018A | ADD_BLIP_FOR_COORD | Blip.AddForCoord | constructor
 | 018B | CHANGE_BLIP_DISPLAY |
 | 018C | ADD_ONE_OFF_SOUND |
 | 018D | ADD_CONTINUOUS_SOUND |
