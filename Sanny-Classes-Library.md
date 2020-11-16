@@ -491,12 +491,12 @@
 | 01E8 | SWITCH_ROADS_OFF | Path.SwitchRoadsOff | static
 | 01E9 | GET_NUMBER_OF_PASSENGERS | Car.GetNumberOfPassengers | getter Car.NumberOfPassengers
 | 01EA | GET_MAXIMUM_NUMBER_OF_PASSENGERS | Car.GetMaximumNumberOfPassengers | getter Car.MaximumNumberOfPassengers 
-| 01EB | SET_CAR_DENSITY_MULTIPLIER |
+| 01EB | SET_CAR_DENSITY_MULTIPLIER | ???
 | 01EC | SET_CAR_HEAVY | Car.SetHeavy
 | 01ED | CLEAR_CHAR_THREAT_SEARCH | Char.ClearThreatSearch
 | 01EE | ACTIVATE_CRANE | Crane.Activate | static
 | 01EF | DEACTIVATE_CRANE | Crane.Deactivate | static
-| 01F0 | SET_MAX_WANTED_LEVEL | 
+| 01F0 | SET_MAX_WANTED_LEVEL | ???
 | 01F1 | SAVE_VAR_INT | | nop
 | 01F2 | SAVE_VAR_FLOAT | | nop
 | 01F3 | IS_CAR_IN_AIR_PROPER | Car.IsInAirProper
@@ -541,9 +541,9 @@
 | 021A | SET_GARAGE_WITH_CAR_MODEL | Garage.CreateWithCarModel | constructor
 | 021B | SET_TARGET_CAR_FOR_MISSION_GARAGE | Garage.SetTargetCar
 | 021C | IS_CAR_IN_MISSION_GARAGE | Garage.IsCarIn
-| 021D | SET_FREE_BOMBS | 
-| 021E | SET_POWERPOINT |
-| 021F | SET_ALL_TAXI_LIGHTS |
+| 021D | SET_FREE_BOMBS | ???
+| 021E | SET_POWERPOINT | ??? PS2 Only
+| 021F | SET_ALL_TAXI_LIGHTS | ???
 | 0220 | IS_CAR_ARMED_WITH_ANY_BOMB | Car.IsArmedWithAnyBomb
 | 0221 | APPLY_BRAKES_TO_PLAYERS_CAR | Pad.ApplyBrakesToPlayersCar | static
 | 0222 | SET_PLAYER_HEALTH | Player.SetHealth | setter Player.Health
