@@ -84,8 +84,8 @@
 | 0051 | RETURN | keyword
 | 0052 | LINE | | nop
 | 0053 | CREATE_PLAYER |  Player.Create | constructor
-| 0054 | GET_PLAYER_COORDINATES | Player.Pos | getter
-| 0055 | SET_PLAYER_COORDINATES | Player.Pos | setter
+| 0054 | GET_PLAYER_COORDINATES | Player.GetCoordinates | getter Player.Pos
+| 0055 | SET_PLAYER_COORDINATES | Player.SetCoordinates | setter Player.Pos
 | 0056 | IS_PLAYER_IN_AREA_2D | Player.IsInArea2d
 | 0057 | IS_PLAYER_IN_AREA_3D | Player.IsInArea3d
 | 0058 | ADD_INT_VAR_TO_INT_VAR | built-in
@@ -160,8 +160,8 @@
 | 009D | CHAR_WANDER_RANGE | | nop
 | 009E | CHAR_FOLLOW_PATH | Char.FollowPath
 | 009F | CHAR_SET_IDLE | Char.SetIdle
-| 00A0 | GET_CHAR_COORDINATES | Char.Pos | getter
-| 00A1 | SET_CHAR_COORDINATES | Char.Pos | setter
+| 00A0 | GET_CHAR_COORDINATES | Char.GetCoordinates | getter Char.Pos
+| 00A1 | SET_CHAR_COORDINATES | Char.SetCoordinates | setter Char.Pos
 | 00A2 | IS_CHAR_STILL_ALIVE | Char.IsStillAlive
 | 00A3 | IS_CHAR_IN_AREA_2D | Char.IsInArea2d
 | 00A4 | IS_CHAR_IN_AREA_3D | Char.IsInArea3d
@@ -170,8 +170,8 @@
 | 00A7 | CAR_GOTO_COORDINATES | Car.Goto
 | 00A8 | CAR_WANDER_RANDOMLY | Car.WanderRandomly
 | 00A9 | CAR_SET_IDLE | Car.SetIdle
-| 00AA | GET_CAR_COORDINATES | Car.Pos | getter
-| 00AB | SET_CAR_COORDINATES | Car.Pos | setter
+| 00AA | GET_CAR_COORDINATES | Car.GetCoordinates | getter Car.Pos
+| 00AB | SET_CAR_COORDINATES | Car.SetCoordinates | setter Car.Pos
 | 00AC | IS_CAR_STILL_ALIVE | Car.IsStillAlive
 | 00AD | SET_CAR_CRUISE_SPEED | Car.SetCruiseSpeed
 | 00AE | SET_CAR_DRIVING_STYLE | Car.SetDrivingStyle
@@ -191,8 +191,8 @@
 | 00BC | PRINT_NOW | Text.PrintNow | static
 | 00BD | PRINT_SOON | Text.PrintSoon | static
 | 00BE | CLEAR_PRINTS | Text.Clear | static
-| 00BF | GET_TIME_OF_DAY | Clock.TimeOfDay | getter, static
-| 00C0 | SET_TIME_OF_DAY | Clock.TimeOfDay | setter, static
+| 00BF | GET_TIME_OF_DAY | Clock.GetTimeOfDay | static, getter Clock.TimeOfDay
+| 00C0 | SET_TIME_OF_DAY | Clock.SetTimeOfDay | static, setter Clock.TimeOfDay
 | 00C1 | GET_MINUTES_TO_TIME_OF_DAY | Clock.GetMinutesToTimeOfDay | static
 | 00C2 | IS_POINT_ON_SCREEN | Camera.IsPointOnScreen | static
 | 00C3 | DEBUG_ON | | nop
@@ -217,8 +217,8 @@
 | 00D6 | IF | keyword
 | 00D7 | LAUNCH_MISSION | keyword
 | 00D8 | MISSION_HAS_FINISHED | keyword
-| 00D9 | STORE_CAR_CHAR_IS_IN | Char.MissionCar | getter
-| 00DA | STORE_CAR_PLAYER_IS_IN | Player.MissionCar | getter
+| 00D9 | STORE_CAR_CHAR_IS_IN | Char.StoreCarIsIn | getter Char.MissionCar
+| 00DA | STORE_CAR_PLAYER_IS_IN | Player.StoreCarIsIn | getter Player.MissionCar
 | 00DB | IS_CHAR_IN_CAR | Char.IsInCar
 | 00DC | IS_PLAYER_IN_CAR | Player.IsInCar
 | 00DD | IS_CHAR_IN_MODEL | Char.IsInModel
@@ -267,7 +267,7 @@
 | 0108 | DELETE_OBJECT | Object.Delete | destructor
 | 0109 | ADD_SCORE | Player.AddScore
 | 010A | IS_SCORE_GREATER | Player.IsScoreGreater | 
-| 010B | STORE_SCORE | Player.Score | getter
+| 010B | STORE_SCORE | Player.StoreScore | getter Player.Score
 | 010C | GIVE_REMOTE_CONTROLLED_CAR_TO_PLAYER | 
 | 010D | ALTER_WANTED_LEVEL | Player.AlterWantedLevel
 | 010E | ALTER_WANTED_LEVEL_NO_DROP | Player.AlterWantedLevelNoDrop
@@ -368,14 +368,14 @@
 | 016D | ADD_POLICE_RESTART | Restart.AddPoliceRestart | static
 | 016E | OVERRIDE_NEXT_RESTART | Restart.OverrideNextRestart | static
 | 016F | DRAW_SHADOW |
-| 0170 | GET_PLAYER_HEADING | Player.Heading | getter
-| 0171 | SET_PLAYER_HEADING | Player.Heading | setter
-| 0172 | GET_CHAR_HEADING | Char.Heading | getter
-| 0173 | SET_CHAR_HEADING | Char.Heading | setter
-| 0174 | GET_CAR_HEADING | Car.Heading | getter
-| 0175 | SET_CAR_HEADING | Car.Heading | setter
-| 0176 | GET_OBJECT_HEADING | Object.Heading | getter
-| 0177 | SET_OBJECT_HEADING | Object.Heading | setter
+| 0170 | GET_PLAYER_HEADING | Player.GetHeading | getter Player.Heading
+| 0171 | SET_PLAYER_HEADING | Player.SetHeading | setter Player.Heading 
+| 0172 | GET_CHAR_HEADING | Char.GetHeading | getter Char.Heading 
+| 0173 | SET_CHAR_HEADING | Char.SetHeading | setter Char.Heading 
+| 0174 | GET_CAR_HEADING | Car.GetHeading | getter Car.Heading
+| 0175 | SET_CAR_HEADING | Car.SetHeading | setter Car.Heading
+| 0176 | GET_OBJECT_HEADING | Object.GetHeading | getter Object.Heading
+| 0177 | SET_OBJECT_HEADING | Object.SetHeading | setter Object.Heading 
 | 0178 | IS_PLAYER_TOUCHING_OBJECT | Player.IsTouchingObject 
 | 0179 | IS_CHAR_TOUCHING_OBJECT | Char.IsTouchingObject
 | 017A | SET_PLAYER_AMMO | Player.SetAmmo
@@ -443,12 +443,12 @@
 | 01B8 | SET_CURRENT_PLAYER_WEAPON | Player.SetCurrentWeapon
 | 01B9 | SET_CURRENT_CHAR_WEAPON | Char.SetCurrentWeapon
 | 01BA | SET_CURRENT_CAR_WEAPON | | nop
-| 01BB | GET_OBJECT_COORDINATES | Object.Pos | getter
-| 01BC | SET_OBJECT_COORDINATES | Object.Pos | setter
+| 01BB | GET_OBJECT_COORDINATES | Object.GetCoordinates | getter Object.Pos
+| 01BC | SET_OBJECT_COORDINATES | Object.SetCoordinates | setter Object.Pos
 | 01BD | GET_GAME_TIMER | Clock.GetGameTimer | static
 | 01BE | TURN_CHAR_TO_FACE_COORD | Char.TurnToFaceCoord
 | 01BF | TURN_PLAYER_TO_FACE_COORD | Player.TurnToFaceCoord
-| 01C0 | STORE_WANTED_LEVEL | Player.WanterLevel | getter
+| 01C0 | STORE_WANTED_LEVEL | Player.StoreWantedLevel | getter Player.WanterLevel
 | 01C1 | IS_CAR_STOPPED | Car.IsStopped
 | 01C2 | MARK_CHAR_AS_NO_LONGER_NEEDED | Char.MarkAsNoLongerNeeded
 | 01C3 | MARK_CAR_AS_NO_LONGER_NEEDED | Car.MarkAsNoLongerNeeded
@@ -489,16 +489,16 @@
 | 01E6 | PRINT_WITH_NUMBER_SOON | Text.PrintWithNumberSoon | static
 | 01E7 | SWITCH_ROADS_ON | Path.SwitchRoadsOn | static
 | 01E8 | SWITCH_ROADS_OFF | Path.SwitchRoadsOff | static
-| 01E9 | GET_NUMBER_OF_PASSENGERS | Car.NumberOfPassengers | getter
-| 01EA | GET_MAXIMUM_NUMBER_OF_PASSENGERS | Car.MaximumNumberOfPassengers | getter
+| 01E9 | GET_NUMBER_OF_PASSENGERS | Car.GetNumberOfPassengers | getter Car.NumberOfPassengers
+| 01EA | GET_MAXIMUM_NUMBER_OF_PASSENGERS | Car.GetMaximumNumberOfPassengers | getter Car.MaximumNumberOfPassengers 
 | 01EB | SET_CAR_DENSITY_MULTIPLIER |
 | 01EC | SET_CAR_HEAVY | Car.SetHeavy
 | 01ED | CLEAR_CHAR_THREAT_SEARCH | Char.ClearThreatSearch
 | 01EE | ACTIVATE_CRANE | Crane.Activate | static
 | 01EF | DEACTIVATE_CRANE | Crane.Deactivate | static
 | 01F0 | SET_MAX_WANTED_LEVEL | 
-| 01F1 | SAVE_VAR_INT |
-| 01F2 | SAVE_VAR_FLOAT |
+| 01F1 | SAVE_VAR_INT | | nop
+| 01F2 | SAVE_VAR_FLOAT | | nop
 | 01F3 | IS_CAR_IN_AIR_PROPER |
 | 01F4 | IS_CAR_UPSIDEDOWN |
 | 01F5 | GET_PLAYER_CHAR |
