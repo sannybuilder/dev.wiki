@@ -741,7 +741,7 @@
 | 02E2 | SET_CHAR_ACCURACY | Char.SetAccuracy
 | 02E3 | GET_CAR_SPEED | Car.GetSpeed
 | 02E4 | LOAD_CUTSCENE | Cutscene.Load | static
-| 02E5 | CREATE_CUTSCENE_OBJECT | Cutscene.CreateObject | static
+| 02E5 | CREATE_CUTSCENE_OBJECT | Cutscene.CreateObject | constructor
 | 02E6 | SET_CUTSCENE_ANIM | Cutscene.SetAnim | static
 | 02E7 | START_CUTSCENE | Cutscene.Start | static
 | 02E8 | GET_CUTSCENE_TIME | Cutscene.GetTime | static
@@ -750,35 +750,35 @@
 | 02EB | RESTORE_CAMERA_JUMPCUT | Camera.RestoreJumpcut | static
 | 02EC | CREATE_COLLECTABLE1 | Pickup.CreateCollectable1 | constructor
 | 02ED | SET_COLLECTABLE1_TOTAL | Game.SetCollectable1Total | static
-| 02EE | IS_PROJECTILE_IN_AREA |
-| 02EF | DESTROY_PROJECTILES_IN_AREA |
-| 02F0 | DROP_MINE |
-| 02F1 | DROP_NAUTICAL_MINE |
-| 02F2 | IS_CHAR_MODEL |
-| 02F3 | LOAD_SPECIAL_MODEL |
-| 02F4 | CREATE_CUTSCENE_HEAD |
-| 02F5 | SET_CUTSCENE_HEAD_ANIM |
-| 02F6 | SIN |
-| 02F7 | COS |
-| 02F8 | GET_CAR_FORWARD_X |
-| 02F9 | GET_CAR_FORWARD_Y |
-| 02FA | CHANGE_GARAGE_TYPE |
-| 02FB | ACTIVATE_CRUSHER_CRANE |
-| 02FC | PRINT_WITH_2_NUMBERS |
-| 02FD | PRINT_WITH_2_NUMBERS_NOW |
-| 02FE | PRINT_WITH_2_NUMBERS_SOON |
-| 02FF | PRINT_WITH_3_NUMBERS |
-| 0300 | PRINT_WITH_3_NUMBERS_NOW |
-| 0301 | PRINT_WITH_3_NUMBERS_SOON |
-| 0302 | PRINT_WITH_4_NUMBERS |
-| 0303 | PRINT_WITH_4_NUMBERS_NOW |
-| 0304 | PRINT_WITH_4_NUMBERS_SOON |
-| 0305 | PRINT_WITH_5_NUMBERS |
-| 0306 | PRINT_WITH_5_NUMBERS_NOW |
-| 0307 | PRINT_WITH_5_NUMBERS_SOON |
-| 0308 | PRINT_WITH_6_NUMBERS |
-| 0309 | PRINT_WITH_6_NUMBERS_NOW |
-| 030A | PRINT_WITH_6_NUMBERS_SOON |
+| 02EE | IS_PROJECTILE_IN_AREA | World.IsProjectileInArea | static
+| 02EF | DESTROY_PROJECTILES_IN_AREA | World.DestroyProjectilesInArea | static
+| 02F0 | DROP_MINE | Pickup.DropMine | static
+| 02F1 | DROP_NAUTICAL_MINE | Pickup.DropNauticalMine | static
+| 02F2 | IS_CHAR_MODEL | Char.IsModel
+| 02F3 | LOAD_SPECIAL_MODEL | Streaming.LoadSpecialModel | static
+| 02F4 | CREATE_CUTSCENE_HEAD | Cutscene.CreateHead | constructor
+| 02F5 | SET_CUTSCENE_HEAD_ANIM | Cutscene.SetHeadAnim | static
+| 02F6 | SIN | keyword
+| 02F7 | COS | keyword
+| 02F8 | GET_CAR_FORWARD_X | Car.GetForwardX
+| 02F9 | GET_CAR_FORWARD_Y | Car.GetForwardY
+| 02FA | CHANGE_GARAGE_TYPE | Garage.ChangeType
+| 02FB | ACTIVATE_CRUSHER_CRANE | Crane.ActivateCrusherCrane | static
+| 02FC | PRINT_WITH_2_NUMBERS | Text.PrintWith2Numbers | static
+| 02FD | PRINT_WITH_2_NUMBERS_NOW | Text.PrintWith2NumbersNow | static
+| 02FE | PRINT_WITH_2_NUMBERS_SOON | Text.PrintWith2NumbersSoon | static
+| 02FF | PRINT_WITH_3_NUMBERS | Text.PrintWith3Numbers | static
+| 0300 | PRINT_WITH_3_NUMBERS_NOW | Text.PrintWith3NumbersNow | static
+| 0301 | PRINT_WITH_3_NUMBERS_SOON | Text.PrintWith3NumbersSoon | static
+| 0302 | PRINT_WITH_4_NUMBERS | Text.PrintWith4Numbers | static
+| 0303 | PRINT_WITH_4_NUMBERS_NOW | Text.PrintWith4NumbersNow | static
+| 0304 | PRINT_WITH_4_NUMBERS_SOON | Text.PrintWith4NumbersSoon | static
+| 0305 | PRINT_WITH_5_NUMBERS | Text.PrintWith5Numbers | static
+| 0306 | PRINT_WITH_5_NUMBERS_NOW | Text.PrintWith5NumbersNow | static
+| 0307 | PRINT_WITH_5_NUMBERS_SOON | Text.PrintWith5NumbersSoon | static
+| 0308 | PRINT_WITH_6_NUMBERS | Text.PrintWith6Numbers | static
+| 0309 | PRINT_WITH_6_NUMBERS_NOW | Text.PrintWith6NumbersNow | static
+| 030A | PRINT_WITH_6_NUMBERS_SOON | Text.PrintWith6NumbersSoon | static
 | 030B | SET_CHAR_OBJ_FOLLOW_CHAR_IN_FORMATION |
 | 030C | PLAYER_MADE_PROGRESS |
 | 030D | SET_PROGRESS_TOTAL |
