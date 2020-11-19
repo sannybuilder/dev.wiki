@@ -780,7 +780,7 @@
 | 0309 | PRINT_WITH_6_NUMBERS_NOW | Text.PrintWith6NumbersNow | static
 | 030A | PRINT_WITH_6_NUMBERS_SOON | Text.PrintWith6NumbersSoon | static
 | 030B | SET_CHAR_OBJ_FOLLOW_CHAR_IN_FORMATION | Char.SetObjFollowCharInFormation
-| 030C | PLAYER_MADE_PROGRESS | Stat.IncreasePlayerMadeProgress | static
+| 030C | PLAYER_MADE_PROGRESS | Stat.PlayerMadeProgress | static
 | 030D | SET_PROGRESS_TOTAL | Stat.SetProgressTotal | static
 | 030E | REGISTER_JUMP_DISTANCE | Stat.RegisterJumpDistance | static
 | 030F | REGISTER_JUMP_HEIGHT | Stat.RegisterJumpHeight | static
