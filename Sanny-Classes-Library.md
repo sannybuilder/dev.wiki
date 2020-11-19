@@ -779,20 +779,20 @@
 | 0308 | PRINT_WITH_6_NUMBERS | Text.PrintWith6Numbers | static
 | 0309 | PRINT_WITH_6_NUMBERS_NOW | Text.PrintWith6NumbersNow | static
 | 030A | PRINT_WITH_6_NUMBERS_SOON | Text.PrintWith6NumbersSoon | static
-| 030B | SET_CHAR_OBJ_FOLLOW_CHAR_IN_FORMATION |
-| 030C | PLAYER_MADE_PROGRESS |
-| 030D | SET_PROGRESS_TOTAL |
-| 030E | REGISTER_JUMP_DISTANCE |
-| 030F | REGISTER_JUMP_HEIGHT |
-| 0310 | REGISTER_JUMP_FLIPS |
-| 0311 | REGISTER_JUMP_SPINS |
-| 0312 | REGISTER_JUMP_STUNT |
-| 0313 | REGISTER_UNIQUE_JUMP_FOUND |
-| 0314 | SET_UNIQUE_JUMPS_TOTAL |
-| 0315 | REGISTER_PASSENGER_DROPPED_OFF_TAXI |
-| 0316 | REGISTER_MONEY_MADE_TAXI |
-| 0317 | REGISTER_MISSION_GIVEN |
-| 0318 | REGISTER_MISSION_PASSED |
+| 030B | SET_CHAR_OBJ_FOLLOW_CHAR_IN_FORMATION | Char.SetObjFollowCharInFormation
+| 030C | PLAYER_MADE_PROGRESS | Stat.IncreasePlayerMadeProgress | static
+| 030D | SET_PROGRESS_TOTAL | Stat.SetProgressTotal | static
+| 030E | REGISTER_JUMP_DISTANCE | Stat.RegisterJumpDistance | static
+| 030F | REGISTER_JUMP_HEIGHT | Stat.RegisterJumpHeight | static
+| 0310 | REGISTER_JUMP_FLIPS | Stat.RegisterJumpFlips | static
+| 0311 | REGISTER_JUMP_SPINS | Stat.RegisterJumpSpins | static
+| 0312 | REGISTER_JUMP_STUNT | Stat.RegisterJumpStunt | static
+| 0313 | REGISTER_UNIQUE_JUMP_FOUND | Stat.RegisterUniqueJumpFound | static
+| 0314 | SET_UNIQUE_JUMPS_TOTAL | Stat.SetUniqueJumpsTotal | static
+| 0315 | REGISTER_PASSENGER_DROPPED_OFF_TAXI | Stat.RegisterPassengerDroppedOffTaxi | static
+| 0316 | REGISTER_MONEY_MADE_TAXI | Stat.RegisterMoneyMadeTaxi | static
+| 0317 | REGISTER_MISSION_GIVEN | Stat.RegisterMissionGiven | static
+| 0318 | REGISTER_MISSION_PASSED | Stat.RegisterMissionPassed | static
 | 0319 | SET_CHAR_RUNNING |
 | 031A | REMOVE_ALL_SCRIPT_FIRES |
 | 031B | IS_FIRST_CAR_COLOUR |
