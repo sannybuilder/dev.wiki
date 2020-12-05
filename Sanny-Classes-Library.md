@@ -76,8 +76,8 @@
 | 0049 | IS_FLOAT_VAR_NOT_EQUAL_TO_FLOAT_VAR | built-in
 | 004A | IS_FLOAT_LVAR_NOT_EQUAL_TO_FLOAT_LVAR | built-in
 | 004B | IS_FLOAT_VAR_NOT_EQUAL_TO_FLOAT_LVAR | built-in
-| 004C | GOTO_IF_TRUE | built-in
-| 004D | GOTO_IF_FALSE | built-in
+| 004C | GOTO_IF_TRUE | keyword
+| 004D | GOTO_IF_FALSE | keyword
 | 004E | TERMINATE_THIS_SCRIPT | keyword
 | 004F | START_NEW_SCRIPT | keyword
 | 0050 | GOSUB | keyword
