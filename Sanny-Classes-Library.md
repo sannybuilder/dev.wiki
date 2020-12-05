@@ -732,8 +732,8 @@
 | 02D9 | CLEAR_NUMBER_OF_POWER_PILLS_EATEN | Pacman.ClearNumberOfPowerPillsEaten | static
 | 02DA | ADD_POWER_PILL | Pacman.AddPowerPill | static
 | 02DB | SET_BOAT_CRUISE_SPEED | Boat.SetCruiseSpeed
-| 02DC | GET_RANDOM_CHAR_IN_AREA | World.GetRandomCharInArea | static
-| 02DD | GET_RANDOM_CHAR_IN_ZONE | World.GetRandomCharInZone | static
+| 02DC | GET_RANDOM_CHAR_IN_AREA | World.GetRandomCharInArea | constructor
+| 02DD | GET_RANDOM_CHAR_IN_ZONE | World.GetRandomCharInZone | constructor
 | 02DE | IS_PLAYER_IN_TAXI | Player.IsInTaxi
 | 02DF | IS_PLAYER_SHOOTING | Player.IsShooting
 | 02E0 | IS_CHAR_SHOOTING | Char.IsShooting
@@ -793,25 +793,25 @@
 | 0316 | REGISTER_MONEY_MADE_TAXI | Stat.RegisterMoneyMadeTaxi | static
 | 0317 | REGISTER_MISSION_GIVEN | Stat.RegisterMissionGiven | static
 | 0318 | REGISTER_MISSION_PASSED | Stat.RegisterMissionPassed | static
-| 0319 | SET_CHAR_RUNNING |
-| 031A | REMOVE_ALL_SCRIPT_FIRES |
-| 031B | IS_FIRST_CAR_COLOUR |
-| 031C | IS_SECOND_CAR_COLOUR |
-| 031D | HAS_CHAR_BEEN_DAMAGED_BY_WEAPON |
-| 031E | HAS_CAR_BEEN_DAMAGED_BY_WEAPON |
-| 031F | IS_CHAR_IN_CHARS_GROUP |
-| 0320 | IS_CHAR_IN_PLAYERS_GROUP |
-| 0321 | EXPLODE_CHAR_HEAD |
-| 0322 | EXPLODE_PLAYER_HEAD |
-| 0323 | ANCHOR_BOAT |
-| 0324 | SET_ZONE_GROUP |
-| 0325 | START_CAR_FIRE |
-| 0326 | START_CHAR_FIRE |
-| 0327 | GET_RANDOM_CAR_OF_TYPE_IN_AREA |
-| 0328 | GET_RANDOM_CAR_OF_TYPE_IN_ZONE |
-| 0329 | HAS_RESPRAY_HAPPENED |
-| 032A | SET_CAMERA_ZOOM |
-| 032B | CREATE_PICKUP_WITH_AMMO |
+| 0319 | SET_CHAR_RUNNING | Char.SetRunning
+| 031A | REMOVE_ALL_SCRIPT_FIRES | ScriptFire.RemoveAll | static
+| 031B | IS_FIRST_CAR_COLOUR | Car.IsFirstColour
+| 031C | IS_SECOND_CAR_COLOUR | Car.IsSecondColour
+| 031D | HAS_CHAR_BEEN_DAMAGED_BY_WEAPON | Char.HasBeenDamagedByWeapon
+| 031E | HAS_CAR_BEEN_DAMAGED_BY_WEAPON | Car.HasBeenDamagedByWeapon
+| 031F | IS_CHAR_IN_CHARS_GROUP | Char.IsInCharsGroup
+| 0320 | IS_CHAR_IN_PLAYERS_GROUP | Char.IsInPlayersGroup
+| 0321 | EXPLODE_CHAR_HEAD | Char.ExplodeHead
+| 0322 | EXPLODE_PLAYER_HEAD | Player.ExplodeHead
+| 0323 | ANCHOR_BOAT | Boat.Anchor
+| 0324 | SET_ZONE_GROUP | Zone.SetGroup | static
+| 0325 | START_CAR_FIRE | ScriptFire.StartCarFire | constructor
+| 0326 | START_CHAR_FIRE | ScriptFire.StartCharFire | constructor
+| 0327 | GET_RANDOM_CAR_OF_TYPE_IN_AREA | World.GetRandomCarOfTypeInArea | constructor
+| 0328 | GET_RANDOM_CAR_OF_TYPE_IN_ZONE | World.GetRandomCarOfTypeInZone | constructor
+| 0329 | HAS_RESPRAY_HAPPENED | ???.HasResprayHappened
+| 032A | SET_CAMERA_ZOOM | Camera.SetZoom
+| 032B | CREATE_PICKUP_WITH_AMMO | Pickup.CreateWithAmmo
 | 032C | SET_CAR_RAM_CAR |
 | 032D | SET_CAR_BLOCK_CAR |
 | 032E | SET_CHAR_OBJ_CATCH_TRAIN |
