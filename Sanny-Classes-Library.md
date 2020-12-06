@@ -896,7 +896,7 @@
 | 037D | SET_4_PHONE_MESSAGES | PhoneInfo.Set4Messages
 | 037E | IS_SNIPER_BULLET_IN_AREA | World.IsSniperBulletInArea | static
 | 037F | GIVE_PLAYER_DETONATOR | ???.GivePlayerDetonator | static
-| 0380 | SET_COLL_OBJ_STEAL_ANY_CAR | SetCollObjStealAnyCar | nop
+| 0380 | SET_COLL_OBJ_STEAL_ANY_CAR | | nop
 | 0381 | SET_OBJECT_VELOCITY | Object.SetVelocity
 | 0382 | SET_OBJECT_COLLISION | Object.SetCollision
 | 0383 | IS_ICECREAM_JINGLE_ON | Car.IsIcecreamJingleOn
