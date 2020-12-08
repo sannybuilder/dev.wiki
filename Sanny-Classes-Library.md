@@ -1029,7 +1029,7 @@
 | 03FF | REGISTER_4X4_THREE_TIME | Stat.Register4X4ThreeTime | static
 | 03FE | SET_CHAR_MONEY | Char.SetMoney
 | 0400 | REGISTER_4X4_MAYHEM_TIME | Stat.Register4X4MayhemTime | static
-| 0400 | GET_OFFSET_FROM_OBJECT_IN_WORLD_COORDS | GetOffsetFromObjectInWorldCoords
+| 0400 | GET_OFFSET_FROM_OBJECT_IN_WORLD_COORDS | ???.GetOffsetFromObjectInWorldCoords
 | 0401 | REGISTER_LIFE_SAVED | Stat.RegisterLifeSaved | static
 | 0402 | REGISTER_CRIMINAL_CAUGHT | Stat.RegisterCriminalCaught | static
 | 0403 | REGISTER_AMBULANCE_LEVEL | Stat.RegisterAmbulanceLevel | static
