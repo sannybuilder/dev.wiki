@@ -543,7 +543,7 @@
 | 021C | IS_CAR_IN_MISSION_GARAGE | Garage.IsCarIn
 | 021D | SET_FREE_BOMBS | Game.SetFreeBombs | static
 | 021E | SET_POWERPOINT | Game.SetPowerpoint
-| 021F | SET_ALL_TAXI_LIGHTS | ???.SetAllTaxiLights | static
+| 021F | SET_ALL_TAXI_LIGHTS | Game.SetAllTaxiLights | static
 | 0220 | IS_CAR_ARMED_WITH_ANY_BOMB | Car.IsArmedWithAnyBomb
 | 0221 | APPLY_BRAKES_TO_PLAYERS_CAR | Pad.ApplyBrakesToPlayersCar | static
 | 0222 | SET_PLAYER_HEALTH | Player.SetHealth | setter Player.Health
@@ -809,7 +809,7 @@
 | 0326 | START_CHAR_FIRE | ScriptFire.StartCharFire | constructor
 | 0327 | GET_RANDOM_CAR_OF_TYPE_IN_AREA | World.GetRandomCarOfTypeInArea | constructor
 | 0328 | GET_RANDOM_CAR_OF_TYPE_IN_ZONE | World.GetRandomCarOfTypeInZone | constructor
-| 0329 | HAS_RESPRAY_HAPPENED | ???.HasResprayHappened
+| 0329 | HAS_RESPRAY_HAPPENED | Game.HasResprayHappened
 | 032A | SET_CAMERA_ZOOM | Camera.SetZoom
 | 032B | CREATE_PICKUP_WITH_AMMO | Pickup.CreateWithAmmo
 | 032C | SET_CAR_RAM_CAR | Car.SetRamCar
@@ -821,7 +821,7 @@
 | 0332 | SET_CHAR_BLEEDING | Char.SetBleeding
 | 0333 | SET_CAR_FUNNY_SUSPENSION | Car.SetFunnySuspension
 | 0334 | SET_CAR_BIG_WHEELS | Car.SetBigWheels
-| 0335 | SET_FREE_RESPRAYS | ???.SetFreeResprays
+| 0335 | SET_FREE_RESPRAYS | Game.SetFreeResprays
 | 0336 | SET_PLAYER_VISIBLE | Player.SetVisible
 | 0337 | SET_CHAR_VISIBLE | Char.SetVisible
 | 0338 | SET_CAR_VISIBLE | Car.SetVisible
@@ -849,7 +849,7 @@
 | 034E | SLIDE_OBJECT | Object.Slide
 | 034F | REMOVE_CHAR_ELEGANTLY | Char.RemoveElegantly
 | 0350 | SET_CHAR_STAY_IN_SAME_PLACE | Char.SetStayInSamePlace
-| 0351 | IS_NASTY_GAME | ???.IsNastyGame
+| 0351 | IS_NASTY_GAME | Game.IsNastyGame
 | 0352 | UNDRESS_CHAR | Char.Undress
 | 0353 | DRESS_CHAR | Char.Dress
 | 0354 | START_CHASE_SCENE | ChaseScene.Start |static
@@ -916,7 +916,7 @@
 | 0391 | REMOVE_TEXTURE_DICTIONARY | Txd.Remove | static
 | 0392 | SET_OBJECT_DYNAMIC | Object.SetDynamic
 | 0393 | SET_CHAR_ANIM_SPEED | Char.SetAnimSpeed
-| 0394 | PLAY_MISSION_PASSED_TUNE | ???.PlayMissionPassedTune
+| 0394 | PLAY_MISSION_PASSED_TUNE | Audio.PlayMissionPassedTune
 | 0395 | CLEAR_AREA | World.ClearArea | static
 | 0396 | FREEZE_ONSCREEN_TIMER | Screen.FreezeOnscreenTimer | static
 | 0397 | SWITCH_CAR_SIREN | Car.SwitchSiren
