@@ -849,7 +849,7 @@
 | 034E | SLIDE_OBJECT | Object.Slide
 | 034F | REMOVE_CHAR_ELEGANTLY | Char.RemoveElegantly
 | 0350 | SET_CHAR_STAY_IN_SAME_PLACE | Char.SetStayInSamePlace
-| 0351 | IS_NASTY_GAME | Game.IsNastyGame
+| 0351 | IS_NASTY_GAME | Game.IsNasty
 | 0352 | UNDRESS_CHAR | Char.Undress
 | 0353 | DRESS_CHAR | Char.Dress
 | 0354 | START_CHASE_SCENE | ChaseScene.Start |static
