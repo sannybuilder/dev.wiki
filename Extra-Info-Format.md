@@ -8,9 +8,9 @@ A script with the Extra Info section is structured in the following way
 ```
 OFFSET  TYPE      DESCRIPTION
 0000    byte[n]   script section (compiled opcodes)
-n       byte[nn]  extra info section
-n+nn    DWORD     extra info section start offset (n)
-n+nn+4  CHAR[8]   __SBFTR
+n       byte[m]  extra info section
+n+m     DWORD     extra info section start offset (n)
+n+m+4   CHAR[8]   __SBFTR
 ```
 `__SBFTR` is the null-terminated string literal (8 bytes) that signals the disassembler that the preceding chunk of data is the Sanny's extra info section. If the literal is not `__SBFTR` the disassembler treats the whole file as compiled code.
 
