@@ -8,7 +8,7 @@ A script with the Extra Info section is structured in the following way
 ```
 OFFSET  TYPE      DESCRIPTION
 0000    byte[n]   script section (compiled opcodes)
-n       byte[m]  extra info section
+n       byte[m]   extra info section
 n+m     DWORD     extra info section start offset (n)
 n+m+4   CHAR[8]   __SBFTR
 ```
