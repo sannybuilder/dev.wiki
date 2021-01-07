@@ -1,6 +1,6 @@
 Sanny Builder does not use [SemVer](https://semver.org/) as breaking changes could be made in minor versions. In general breaking changes are avoided and added only when absolutely necessary and the impact is minimal.
 
-Sanny Builder uses different schemas for releases and preview builds.
+Sanny Builder uses different versioning for releases and preview builds.
 
 ## Releases
 
