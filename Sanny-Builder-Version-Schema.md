@@ -12,7 +12,7 @@ major.minor.patch
 * `minor` is the release number.
 * `patch` is the number of updates for the given release. Starts with 0.
 
-Each development iteration starts with identifying a scope of changes for the new release. A new Roadmap is drafted. When all features are implemented a new release is issued with the patch number being 0. For example, v3.7.0.
+Each development iteration starts from identifying a scope of changes for the new release. A new Roadmap is drafted. When all features are implemented a new release is issued with the patch number being 0. For example, v3.7.0.
 
 Once a new release is published it's time to fix some bugs and improve tool stability. Usually it takes one to three updates to be made between releases. Once the tool is stable enough, the process repeats.
 
