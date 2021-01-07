@@ -2,7 +2,7 @@ Sanny Builder does not use [SemVer](https://semver.org/) as breaking changes cou
 
 Sanny Builder uses different schemas for releases and preview builds.
 
-## Release Version
+## Releases
 
 ```
 major.minor.patch
@@ -16,7 +16,7 @@ Each development iteration starts from identifying a scope of changes for the ne
 
 Once a new release is published it's time to fix some bugs and improve tool stability. Usually it takes one to three updates to be made between releases. Once the tool is stable enough, the process repeats.
 
-## Preview Build
+## Preview Builds
 
 ```
 major.minor.patch-alpha.n
