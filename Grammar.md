@@ -42,9 +42,10 @@ typed_vars := ( typed_var | typed_array ) [ "," typed_vars ]
 typed_var := var_name [ "=" any ]
 typed_array := var_name [ "[" int_constant "]" ]
 ```
-### [Inline constants](https://docs.sannybuilder.com/coding/constants)
+### [Constants](https://docs.sannybuilder.com/coding/constants)
 ```
 inline_const_decl := "const" whitespace consts
+const_decl_multi := "const" ( eol consts )+ eol "end"
 ```
 ### [Typed Vars](https://docs.sannybuilder.com/coding/variables#shorter-form-of-declaration)
 ```
@@ -54,6 +55,5 @@ typed_var_decl := var_type_primitive whitespace typed_vars
 ### [Variables](https://docs.sannybuilder.com/coding/variables#declaring-a-variable-type) and [Arrays](https://docs.sannybuilder.com/coding/arrays#array-declaration)
 ```
 var_decl := "var" whitespace vars
-
 var_decl_multi := "var" ( eol vars )+ eol "end"
 ```
