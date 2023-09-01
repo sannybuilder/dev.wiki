@@ -1,6 +1,7 @@
 ## Base
 ```
 digit := "0".."9"
+int_number := digit ( digit )*
 alpha := "a".."z" | "A".."Z" | "_"
 whitespace := (" ")+
 any := (.)+
@@ -23,5 +24,4 @@ gvar := "$" ( digit | alpha  )+
 adma := "&" int_number
 lvar := int_number "@"
 identifier := alpha ( alpha | digit )*
-int_number := digit ( digit )*
 ```
