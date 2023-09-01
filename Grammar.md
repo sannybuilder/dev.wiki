@@ -1,10 +1,18 @@
 ## Base
 ```
 digit := "0".."9"
-int_number := digit ( digit )*
 alpha := "a".."z" | "A".."Z" | "_"
 whitespace := (" ")+
 any := (.)+
+```
+## Expressions
+
+```
+int_number := digit ( digit )*
+gvar := "$" ( digit | alpha  )+ 
+adma := "&" int_number
+lvar := int_number "@"
+identifier := alpha ( alpha | digit )*
 ```
 ## Declarations
 ```
@@ -15,13 +23,4 @@ typed_var_name := ( gvar | adma  | lvar | identifier ) [ "[" ( int_number | iden
 
 inline_const_decl := "const" whitespace consts
 consts := identifier "=" any [ "," consts ]
-```
-
-## Expressions
-
-```
-gvar := "$" ( digit | alpha  )+ 
-adma := "&" int_number
-lvar := int_number "@"
-identifier := alpha ( alpha | digit )*
 ```
