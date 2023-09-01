@@ -14,8 +14,8 @@
 digit := "0".."9"
 alpha := "a".."z" | "A".."Z" | "_"
 whitespace := (" ")+
-eol := "\n"
-any := (.)+
+eol := ("\n")+
+any := .+
 class_names = ..CLASS_NAMES # names from classes.db
 ```
 ## Expressions
