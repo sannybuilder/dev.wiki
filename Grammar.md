@@ -14,6 +14,7 @@
 digit := "0".."9"
 alpha := "a".."z" | "A".."Z" | "_"
 whitespace := (" ")+
+eol := 0 | 10 | 13
 any := (.)+
 class_names = ..CLASS_NAMES # names from classes.db
 ```
@@ -53,4 +54,6 @@ typed_var_decl := var_type_primitive whitespace typed_vars
 ### [Variables](https://docs.sannybuilder.com/coding/variables#declaring-a-variable-type) and [Arrays](https://docs.sannybuilder.com/coding/arrays#array-declaration)
 ```
 var_decl := "var" whitespace vars
+
+var_decl_multi := "var" eol vars [ eol vars ] eol "end"
 ```
