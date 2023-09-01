@@ -16,9 +16,8 @@ identifier := alpha ( alpha | digit )*
 ```
 ## Declarations
 ```
-typed_var_decl := typed_var_type whitespace typed_vars
+typed_var_decl := ("int" | "float" | "string" | "longstring") whitespace typed_vars
 typed_vars := name [ "=" any ] [ "," typed_vars ]
-typed_var_type := "int" | "float" | "string" | "longstring"
 typed_var_name := ( gvar | adma  | lvar | identifier ) [ "[" ( int_number | identifier )  "]" ]
 
 inline_const_decl := "const" whitespace consts
