@@ -29,18 +29,28 @@ int_constant := int_number  | identifier
 ```
 ## Declarations
 ```
-inline_const_decl := "const" whitespace consts
 consts := identifier "=" any [ "," consts ]
 
 var_name := gvar | adma  | lvar | identifier
 var_type_primitive := "int" | "float" | "string" | "longstring"
 var_type := var_type_primitive | class_names
 
-typed_var_decl := var_type_primitive whitespace typed_vars
+vars := var_name ":" ( var_type [ "=" any ] | "array" int_constant "of" var_type )
+
 typed_vars := ( typed_var | typed_array ) [ "," typed_vars ]
 typed_var := var_name [ "=" any ]
 typed_array := var_name [ "[" int_constant "]" ]
+```
+### [Inline constants](https://docs.sannybuilder.com/coding/constants)
+```
+inline_const_decl := "const" whitespace consts
+```
+### [Typed Vars](https://docs.sannybuilder.com/coding/variables#shorter-form-of-declaration)
+```
+typed_var_decl := var_type_primitive whitespace typed_vars
+```
 
+### [Variables](https://docs.sannybuilder.com/coding/variables#declaring-a-variable-type) and [Arrays](https://docs.sannybuilder.com/coding/arrays#array-declaration)
+```
 var_decl := "var" whitespace vars
-vars := var_name ":" ( var_type [ "=" any ] | "array" int_constant "of" var_type )
 ```
