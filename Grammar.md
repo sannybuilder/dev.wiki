@@ -23,12 +23,11 @@ consts := identifier "=" any [ "," consts ]
 var_name := gvar | adma  | lvar | identifier
 var_type_primitive := "int" | "float" | "string" | "longstring"
 var_type := var_type_primitive | class_names
+var_type_array := "array" int_number "of" var_type 
 
 typed_var_decl := var_type_primitive whitespace typed_vars
-typed_vars := typed_var_name [ "=" any ] [ "," typed_vars ]
-typed_var_name := var_name [ "[" ( int_number | identifier )  "]" ]
+typed_vars := var_name [ "[" ( int_number | identifier )  "]" ] [ "=" any ] [ "," typed_vars ]
 
 var_decl := "var" whitespace vars
 vars := var_name ":" ( var_type | var_type_array )
-var_type_array := "array" int_number "of" var_type 
 ```
