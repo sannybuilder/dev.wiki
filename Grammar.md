@@ -1,12 +1,12 @@
 ### notation 
-`|` - one of
-`( )` - group
-`( )*` - zero or more
-`( )+` - one or more
-`""` - terminal
-`..` - sequence
-`.` - any character
-`[ ]` - zero or one (optional)
+* `|` - one of
+* `( )` - group
+* `( )*` - zero or more
+* `( )+` - one or more
+* `""` - terminal
+* `..` - sequence
+* `.` - any character
+* `[ ]` - zero or one (optional)
 
 ## Base
 ```
