@@ -1,5 +1,5 @@
 Whitespaces are optional unless specified otherwise. 
-Grammar is valid for Sanny Builder 3.9.
+Rules below are valid for Sanny Builder 3.9.
 
 ## notation 
 * `|` - one of
