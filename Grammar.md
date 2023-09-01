@@ -4,7 +4,7 @@
 * `( )*` - zero or more
 * `( )+` - one or more
 * `""` - terminal
-* `..` - sequence
+* `..` - range
 * `.` - any character
 * `[ ]` - zero or one (optional)
 * `A..Z` - dynamic values (i.e. read from a config file)
