@@ -26,7 +26,9 @@ var_type := var_type_primitive | class_names
 var_type_array := "array" int_number "of" var_type 
 
 typed_var_decl := var_type_primitive whitespace typed_vars
-typed_vars := var_name [ "[" ( int_number | identifier )  "]" ] [ "=" any ] [ "," typed_vars ]
+typed_vars := ( typed_var | typed_array ) [ "," typed_vars ]
+typed_var := var_name [ "=" any ]
+typed_array := var_name [ "[" ( int_number | identifier )  "]" ]
 
 var_decl := "var" whitespace vars
 vars := var_name ":" ( var_type | var_type_array )
