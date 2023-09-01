@@ -7,7 +7,7 @@
 * `..` - sequence
 * `.` - any character
 * `[ ]` - zero or one (optional)
-* ALL_CAPS - dynamic values (i.e. read from a config file)
+* `A..Z` - dynamic values (i.e. read from a config file)
 
 ## Base
 ```
