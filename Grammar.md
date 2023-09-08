@@ -61,3 +61,9 @@ typed_var_decl := var_type_primitive whitespace typed_vars
 var_decl := "var" whitespace vars
 var_decl_multi := "var" ( eol vars )+ eol "end"
 ```
+
+## Directives
+
+```
+directive := "{$" identifier [any] "}"
+```
