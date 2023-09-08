@@ -30,7 +30,7 @@ gvar := "$" ( digit | alpha  )+
 adma := "&" int_number
 lvar := int_number "@"
 identifier := alpha ( alpha | digit )*
-int_constant := int_number  | identifier 
+int_constant := int_number | identifier 
 ```
 ## Declarations
 ```
@@ -65,5 +65,5 @@ var_decl_multi := "var" ( eol vars )+ eol "end"
 ## Directives
 
 ```
-directive := "{$" identifier [any] "}"
+directive := "{$" identifier [whitespace any] "}"
 ```
