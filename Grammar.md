@@ -17,6 +17,7 @@ Rules below are valid for Sanny Builder 3.9.
 ```
 digit := "0".."9"
 alpha := "a".."z" | "A".."Z" | "_"
+digit_hex := ( digit | "A".."F" | "a".."f" )
 whitespace := (" ")+
 eol := (\n)+
 any := (.)+
@@ -30,6 +31,7 @@ class_names = ..CLASS_NAMES # names from classes.db
 identifier := alpha ( alpha | digit )*
 const_name = identifier
 literal_int := digit ( digit )*
+int_constant := literal_int | const_name
 ```
 
 ### Variables
@@ -37,10 +39,7 @@ literal_int := digit ( digit )*
 var_global := "$" ( digit | alpha  )+ 
 var_adma := "&" literal_int
 var_local := literal_int "@"
-
 var_name := var_global | var_local | var_adma | const_name
-int_constant := literal_int | const_name
-
 var_type_primitive := "int" | "float" | "string" | "longstring"
 var_type := var_type_primitive | class_names
 ```
@@ -63,19 +62,27 @@ typed_var_decl := var_name [ ( "=" any | "[" int_constant "]" ) ] [ "," typed_va
 ### [Constants](https://docs.sannybuilder.com/coding/constants)
 ```
 const_decl_inline := "const" whitespace const_decl eol
-const_decl_multi := "const" eol ( const_decl eol )+ "end" eol
+const_decl_block := "const" eol ( const_decl eol )+ "end" eol
 ```
 
 ### [Variables](https://docs.sannybuilder.com/coding/variables#declaring-a-variable-type) and [Arrays](https://docs.sannybuilder.com/coding/arrays#array-declaration)
 ```
-var_decl_inline := "var" whitespace var_decl eol
-var_decl_multi := "var" eol ( var_decl eol )+ "end" eol
-var_decl_short := var_type_primitive whitespace typed_var_decl eol
+var_decl_block := "var" eol ( var_decl eol )+ "end" eol
+var_decl_line := "var" whitespace var_decl eol
+var_decl_typed_line := var_type_primitive whitespace typed_var_decl eol
 ```
 
 ## [Directives](https://docs.sannybuilder.com/coding/directives)
 ```
-directive := "{$" identifier [whitespace any] "}" eol
+directive_line := "{$" identifier [whitespace any] "}" eol
+```
+
+## [Hex](https://docs.sannybuilder.com/coding/hex..end)
+
+```
+hex_number := digit_hex [ digit_hex ] [ "(" int_constant ")" ]
+hex_input := ( hex_number | var_adma | var_global | label | string_long | model_name | directive_line )+
+hex_block := "hex" eol ( hex_input eol )+ "end" eol
 ```
 
 ## Script
@@ -83,10 +90,10 @@ directive := "{$" identifier [whitespace any] "}" eol
 ```
 body := ( 
   directive
-  | var_decl_inline 
-  | var_decl_multi 
-  | var_decl_short
-  | const_decl_inline
-  | const_decl_multi
+  | var_decl_line 
+  | var_decl_block
+  | var_decl_typed_line
+  | const_decl_line
+  | const_decl_block
 )+
 ```
