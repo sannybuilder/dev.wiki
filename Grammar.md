@@ -75,5 +75,18 @@ var_decl_short := var_type_primitive whitespace typed_var_decl eol
 
 ## [Directives](https://docs.sannybuilder.com/coding/directives)
 ```
-directive := "{$" identifier [whitespace any] "}"
+directive := "{$" identifier [whitespace any] "}" eol
+```
+
+## Script
+
+```
+body := ( 
+  directive
+  | var_decl_inline 
+  | var_decl_multi 
+  | var_decl_short
+  | const_decl_inline
+  | const_decl_multi
+)+
 ```
