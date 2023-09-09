@@ -27,16 +27,16 @@ class_names = ..CLASS_NAMES # names from classes.db
 ```
 identifier := alpha ( alpha | digit )*
 const_name = identifier
-int_number := digit ( digit )*
-gvar := "$" ( digit | alpha  )+ 
-adma := "&" int_number
-lvar := int_number "@"
+literal_int := digit ( digit )*
+var_global := "$" ( digit | alpha  )+ 
+var_adma := "&" literal_int
+var_local := literal_int "@"
 
-var_name := gvar | adma | lvar | const_name
-int_constant := int_number | const_name
+var_name := var_global | var_local | var_adma | const_name
+int_constant := literal_int | const_name
 
 # arrays
-typed_array_element := ( gvar | lvar | adma ) "(" var_name "," int_number ( "i" | "f" | "s" | "v" )
+typed_array_element := ( var_global | var_local | var_adma ) "(" var_name "," literal_int ( "i" | "f" | "s" | "v" )
 untyped_array_element := var_name "[" ( var_name | int_constant ) "]"
 ```
 
