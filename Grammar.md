@@ -95,5 +95,6 @@ body := (
   | var_decl_typed_line
   | const_decl_line
   | const_decl_block
+  | hex_block
 )+
 ```
