@@ -34,7 +34,7 @@ int_constant := int_number | identifier
 
 # arrays
 typed_array := ( gvar | lvar ) "(" ( gvar | lvar ) "," int_number ( "i" | "f" | "s" | "v" )
-array_element := ( gvar | lvar ) "[" ( gvar | lvar | int_number) "]"
+array_element := ( gvar | lvar ) "[" ( gvar | lvar | int_constant ) "]"
 ```
 
 
@@ -49,9 +49,7 @@ var_type := var_type_primitive | class_names
 
 vars := var_name ":" ( var_type [ "=" any ] | "array" int_constant "of" var_type )
 
-typed_vars := ( typed_var | typed_array ) [ "," typed_vars ]
-typed_var := var_name [ "=" any ]
-typed_array := var_name [ "[" int_constant "]" ]
+typed_vars := var_name [ ( "=" any | "[" int_constant "]" ) ] [ "," typed_vars ]
 ```
 ### [Constants](https://docs.sannybuilder.com/coding/constants)
 ```
