@@ -90,7 +90,7 @@ hex_block := "hex" eol ( hex_input eol )+ "end" eol
 
 ```
 body := ( 
-  directive
+  directive_line
   | var_decl_line 
   | var_decl_block
   | var_decl_typed_line
