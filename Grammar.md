@@ -29,12 +29,13 @@ int_number := digit ( digit )*
 gvar := "$" ( digit | alpha  )+ 
 adma := "&" int_number
 lvar := int_number "@"
+var_name := gvar | adma | lvar | identifier
 identifier := alpha ( alpha | digit )*
 int_constant := int_number | identifier 
 
 # arrays
-typed_array_element := ( gvar | lvar ) "(" ( gvar | lvar ) "," int_number ( "i" | "f" | "s" | "v" )
-untyped_array_element := ( gvar | lvar ) "[" ( gvar | lvar | int_constant ) "]"
+typed_array_element := ( gvar | lvar | adma ) "(" var_name "," int_number ( "i" | "f" | "s" | "v" )
+untyped_array_element := var_name "[" ( var_name | int_constant ) "]"
 ```
 
 
@@ -43,7 +44,7 @@ untyped_array_element := ( gvar | lvar ) "[" ( gvar | lvar | int_constant ) "]"
 ```
 consts := identifier "=" any [ "," consts ]
 
-var_name := gvar | adma  | lvar | identifier
+
 var_type_primitive := "int" | "float" | "string" | "longstring"
 var_type := var_type_primitive | class_names
 
