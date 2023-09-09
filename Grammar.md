@@ -36,34 +36,31 @@ var_name := var_global | var_local | var_adma | const_name
 int_constant := literal_int | const_name
 
 # arrays
-typed_array_element := ( var_global | var_local | var_adma ) "(" var_name "," literal_int ( "i" | "f" | "s" | "v" )
+typed_array_element := ( var_global | var_local | var_adma ) "(" var_name "," literal_int ( "i" | "f" | "s" | "v" ) ")"
 untyped_array_element := var_name "[" ( var_name | int_constant ) "]"
 ```
 
 ## Declarations
 ```
-consts := const_name "=" any [ "," consts ]
 var_type_primitive := "int" | "float" | "string" | "longstring"
 var_type := var_type_primitive | class_names
-vars := var_name ":" ( var_type [ "=" any ] | "array" int_constant "of" var_type )
-typed_vars := var_name [ ( "=" any | "[" int_constant "]" ) ] [ "," typed_vars ]
+
+const_decl := const_name "=" any [ "," const_decl ]
+var_decl := var_name ":" ( var_type [ "=" any ] | "array" int_constant "of" var_type ) [ "," var_decl ]
+typed_var_decl := var_name [ ( "=" any | "[" int_constant "]" ) ] [ "," typed_var_decl ]
 ```
 
 ### [Constants](https://docs.sannybuilder.com/coding/constants)
 ```
-inline_const_decl := "const" whitespace consts
-const_decl_multi := "const" ( eol consts )+ eol "end"
-```
-
-### [Typed Vars](https://docs.sannybuilder.com/coding/variables#shorter-form-of-declaration)
-```
-typed_var_decl := var_type_primitive whitespace typed_vars
+const_decl_inline := "const" whitespace const_decl eol
+const_decl_multi := "const" eol ( const_decl eol )+ "end" eol
 ```
 
 ### [Variables](https://docs.sannybuilder.com/coding/variables#declaring-a-variable-type) and [Arrays](https://docs.sannybuilder.com/coding/arrays#array-declaration)
 ```
-var_decl := "var" whitespace vars
-var_decl_multi := "var" ( eol vars )+ eol "end"
+var_decl_inline := "var" whitespace var_decl eol
+var_decl_multi := "var" eol ( var_decl eol )+ "end" eol
+var_decl_short := var_type_primitive whitespace typed_var_decl eol
 ```
 
 ## [Directives](https://docs.sannybuilder.com/coding/directives)
