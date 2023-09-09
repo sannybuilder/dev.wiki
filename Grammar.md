@@ -81,7 +81,7 @@ directive_line := directive eol
 ## [Hex](https://docs.sannybuilder.com/coding/hex..end)
 
 ```
-hex_number := digit_hex [ digit_hex ] [ "(" int_constant ")" ]
+hex_number := digit_hex [ digit_hex ] [ "(" [whitespace] int_constant [whitespace] ")" ]
 hex_input := ( hex_number | var_adma | var_global | label | string_long | model_name | directive )+
 hex_block := "hex" eol ( hex_input eol )+ "end" eol
 ```
