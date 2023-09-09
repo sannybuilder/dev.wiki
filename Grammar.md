@@ -31,7 +31,14 @@ adma := "&" int_number
 lvar := int_number "@"
 identifier := alpha ( alpha | digit )*
 int_constant := int_number | identifier 
+
+# arrays
+typed_array := ( gvar | lvar ) "(" ( gvar | lvar ) "," int_number ( "i" | "f" | "s" | "v" )
+array_element := ( gvar | lvar ) "[" ( gvar | lvar | int_number) "]"
 ```
+
+
+
 ## Declarations
 ```
 consts := identifier "=" any [ "," consts ]
