@@ -18,7 +18,7 @@ Rules below are valid for Sanny Builder 3.9.
 digit := "0".."9"
 alpha := "a".."z" | "A".."Z" | "_"
 whitespace := (" ")+
-eol := ("\n")+
+eol := (\n)+
 any := (.)+
 class_names = ..CLASS_NAMES # names from classes.db
 ```
