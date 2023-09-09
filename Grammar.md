@@ -63,7 +63,7 @@ var_decl_multi := "var" eol ( var_decl eol )+ "end" eol
 var_decl_short := var_type_primitive whitespace typed_var_decl eol
 ```
 
-## [Directives](https://docs.sannybuilder.com/coding/directives)
+### [Directives](https://docs.sannybuilder.com/coding/directives)
 ```
 directive := "{$" identifier [whitespace any] "}"
 ```
