@@ -40,6 +40,7 @@ typed_array_element := ( var_global | var_local | var_adma ) "(" var_name "," li
 untyped_array_element := var_name "[" ( var_name | int_constant ) "]"
 ```
 
+
 ## Declarations
 ```
 var_type_primitive := "int" | "float" | "string" | "longstring"
@@ -63,7 +64,7 @@ var_decl_multi := "var" eol ( var_decl eol )+ "end" eol
 var_decl_short := var_type_primitive whitespace typed_var_decl eol
 ```
 
-### [Directives](https://docs.sannybuilder.com/coding/directives)
+## [Directives](https://docs.sannybuilder.com/coding/directives)
 ```
 directive := "{$" identifier [whitespace any] "}"
 ```
