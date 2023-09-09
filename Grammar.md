@@ -22,7 +22,7 @@ eol := (\n)+
 any := (.)+
 class_names = ..CLASS_NAMES # names from classes.db
 ```
-## Expressions
+## Elements
 
 ```
 identifier := alpha ( alpha | digit )*
@@ -38,11 +38,8 @@ int_constant := literal_int | const_name
 # arrays
 typed_array_element := ( var_global | var_local | var_adma ) "(" var_name "," literal_int ( "i" | "f" | "s" | "v" ) ")"
 untyped_array_element := var_name "[" ( var_name | int_constant ) "]"
-```
 
-
-## Declarations
-```
+# declarations
 var_type_primitive := "int" | "float" | "string" | "longstring"
 var_type := var_type_primitive | class_names
 
@@ -50,6 +47,9 @@ const_decl := const_name "=" any [ "," const_decl ]
 var_decl := var_name ":" ( var_type [ "=" any ] | "array" int_constant "of" var_type ) [ "," var_decl ]
 typed_var_decl := var_name [ ( "=" any | "[" int_constant "]" ) ] [ "," typed_var_decl ]
 ```
+
+
+## Declarations
 
 ### [Constants](https://docs.sannybuilder.com/coding/constants)
 ```
