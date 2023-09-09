@@ -33,8 +33,8 @@ identifier := alpha ( alpha | digit )*
 int_constant := int_number | identifier 
 
 # arrays
-typed_array := ( gvar | lvar ) "(" ( gvar | lvar ) "," int_number ( "i" | "f" | "s" | "v" )
-array_element := ( gvar | lvar ) "[" ( gvar | lvar | int_constant ) "]"
+typed_array_element := ( gvar | lvar ) "(" ( gvar | lvar ) "," int_number ( "i" | "f" | "s" | "v" )
+untyped_array_element := ( gvar | lvar ) "[" ( gvar | lvar | int_constant ) "]"
 ```
 
 
