@@ -74,14 +74,15 @@ var_decl_typed_line := var_type_primitive whitespace typed_var_decl eol
 
 ## [Directives](https://docs.sannybuilder.com/coding/directives)
 ```
-directive_line := "{$" identifier [whitespace any] "}" eol
+directive := "{$" identifier [whitespace any] "}"
+directive_line := directive eol
 ```
 
 ## [Hex](https://docs.sannybuilder.com/coding/hex..end)
 
 ```
 hex_number := digit_hex [ digit_hex ] [ "(" int_constant ")" ]
-hex_input := ( hex_number | var_adma | var_global | label | string_long | model_name | directive_line )+
+hex_input := ( hex_number | var_adma | var_global | label | string_long | model_name | directive )+
 hex_block := "hex" eol ( hex_input eol )+ "end" eol
 ```
 
