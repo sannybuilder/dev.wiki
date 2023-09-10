@@ -34,7 +34,8 @@ literal_int := digit ( digit )*
 int_constant := literal_int | const_name
 model_name := "#" identifier
 label := "@" identifier
-string_long := """ any """    # printable characters + escape sequences
+string_long := """ any """
+string_short := "'" any "'"
 ```
 
 ### Variables
