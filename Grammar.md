@@ -65,7 +65,7 @@ typed_var_decl := var_name [ ( "=" any | "[" int_constant "]" ) ] [ "," typed_va
 
 ### [Constants](https://docs.sannybuilder.com/coding/constants)
 ```
-const_decl_inline := "const" whitespace const_decl eol
+const_decl_line := "const" whitespace const_decl eol
 const_decl_block := "const" eol ( const_decl eol )+ "end" eol
 ```
 
