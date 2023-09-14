@@ -86,7 +86,7 @@ directive_line := directive eol
 
 ```
 hex_number := digit_hex [ digit_hex ] [ "(" int_constant ")" ]
-hex_input := ( hex_number | var_adma | var_global | label | string_long | model_name | directive )+
+hex_input := (( hex_number | var_adma | var_global | label | string_long | model_name | directive ) whitespace )+
 hex_block := "hex" eol ( hex_input eol )+ "end" eol
 ```
 
