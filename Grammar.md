@@ -45,7 +45,7 @@ string_short := "'" any "'"
 ### Variables
 ```
 var_global := "$" ( digit | alpha  )+ 
-var_adma := "&" literal_int
+var_adma := "&" literal_int:0..65535
 var_local := literal_int "@"
 var_name := var_global | var_local | var_adma | const_name
 var_type_primitive := "int" | "float" | "string" | "longstring"
