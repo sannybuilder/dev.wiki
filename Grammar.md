@@ -58,7 +58,7 @@ untyped_array_element := var_name "[" ( var_name | int_constant ) "]"
 
 ```
 const_decl := const_name "=" any [ "," const_decl ]
-var_decl := var_name ":" ( var_type [ "=" any ] | "array" int_constant "of" var_type ) [ "," var_decl ]
+var_decl := var_name ":" ( var_type [ "=" any ] | "array" whitespace int_constant whitespace "of" whitespace var_type ) [ "," var_decl ]
 typed_var_decl := var_name [ ( "=" any | "[" int_constant "]" ) ] [ "," typed_var_decl ]
 ```
 
