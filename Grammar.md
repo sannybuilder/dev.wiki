@@ -12,6 +12,8 @@ Rules below are valid for Sanny Builder 3.9.
 * `[ ]` - zero or one (optional)
 * `A..Z` - dynamic values (i.e. read from a config file)
 * `#` - comments
+* `:` - constraint (i.e. a subset of predefined identifiers)
+* `<>` - sourced from an external config
 
 ## Base
 ```
@@ -21,9 +23,9 @@ digit_hex := ( digit | "A".."F" | "a".."f" )
 whitespace := (" ")+
 eol := (\n)+
 any := (.)+
-class_names = ..CLASS_NAMES # names from classes.db
-directive_names = ..DIRECTIVE_NAMES # names from compiler.ini
-model_names = ..MODEL_NAMES # names from IDE files
+class_names = <classes.db>
+directive_names = <compiler.ini>
+model_names = <*.ide>
 ```
 ## Elements
 
@@ -34,7 +36,7 @@ identifier := alpha ( alpha | digit )*
 const_name = identifier
 literal_int := digit ( digit )*
 int_constant := literal_int | const_name
-model_name := "#" identifier # model_names
+model_name := "#" identifier:model_names
 label := "@" identifier
 string_long := """ any """
 string_short := "'" any "'"
@@ -47,7 +49,7 @@ var_adma := "&" literal_int
 var_local := literal_int "@"
 var_name := var_global | var_local | var_adma | const_name
 var_type_primitive := "int" | "float" | "string" | "longstring"
-var_type := var_type_primitive | class_names
+var_type := identifier:var_type_primitive | identifier:class_names
 ```
 
 ### Arrays
@@ -80,7 +82,7 @@ var_decl_typed_line := var_type_primitive whitespace typed_var_decl eol
 
 ## [Directives](https://docs.sannybuilder.com/coding/directives)
 ```
-directive_name := "{$" identifier # directive_names
+directive_name := ("{$" identifier):directive_names
 directive := directive_name [whitespace any] "}"
 directive_line := directive eol
 ```
