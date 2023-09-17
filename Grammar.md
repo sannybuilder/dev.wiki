@@ -54,7 +54,7 @@ var_type := identifier:var_type_primitive | identifier:class_names
 
 ### Arrays
 ```
-typed_array_element := ( var_global | var_local | var_adma ) "(" var_name "," literal_int ( "i" | "f" | "s" | "v" ) ")"
+typed_array_element := var_name "(" var_name "," literal_int ( "i" | "f" | "s" | "v" ) ")"
 untyped_array_element := var_name "[" ( var_name | int_constant ) "]"
 ```
 
