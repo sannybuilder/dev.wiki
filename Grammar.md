@@ -110,10 +110,20 @@ alloc_line := alloc(" var_global "," literal_int ")" eol
 random := "random(" ( variable | number ) "," ( variable | number ) ")"
 ```
 
+## Conditions
+
+```
+if_head := "if" [ whitespace ( "and" | "or" | statement ) ] eol
+then := "then" ( whitespace statement | eol )
+else := "else" ( whitespace statement | eol )
+
+if_block := if_head then ( statement )* [ else ( statement )* ] "end" eol
+```
+
 ## Script
 
 ```
-body := ( 
+statement := ( 
   directive_line
   | var_decl_line 
   | var_decl_block
@@ -129,5 +139,7 @@ body := (
   | div_line
   | sqr_line
   | alloc_line
-)+
+  | if_block
+)
+body := (statement)+
 ```
