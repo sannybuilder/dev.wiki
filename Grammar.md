@@ -97,14 +97,14 @@ hex_block := "hex" eol ( hex_input eol )+ "end" eol
 ## Built-ins
 
 ```
-post_increment := variable "++"
-post_decrement := variable "--"
-inc := "inc(" variable [ "," number ] ")"
-dec := "dec(" variable [ "," number ] ")"
-mul := "mul(" variable [ "," number ] ")"
-div := "div(" variable [ "," number ] ")"
-sqr := "sqr(" variable ")"
-alloc := alloc(" var_global "," literal_int ")"
+post_increment_line := variable "++" eol
+post_decrement_line := variable "--" eol
+inc_line := "inc(" variable [ "," number ] ")" eol
+dec_line := "dec(" variable [ "," number ] ")" eol
+mul_line := "mul(" variable [ "," number ] ")" eol
+div_line := "div(" variable [ "," number ] ")" eol
+sqr_line := "sqr(" variable ")" eol
+alloc_line := alloc(" var_global "," literal_int ")" eol
 random := "random(" ( variable | number ) "," ( variable | number ) ")"
 ```
 
@@ -119,13 +119,13 @@ body := (
   | const_decl_line
   | const_decl_block
   | hex_block
-  | post_increment
-  | post_decrement
-  | inc
-  | dec
-  | mul
-  | div
-  | sqr
-  | alloc
+  | post_increment_line
+  | post_decrement_line
+  | inc_line
+  | dec_line
+  | mul_line
+  | div_line
+  | sqr_line
+  | alloc_line
 )+
 ```
