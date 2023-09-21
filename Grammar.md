@@ -119,5 +119,13 @@ body := (
   | const_decl_line
   | const_decl_block
   | hex_block
+  | post_increment
+  | post_decrement
+  | inc
+  | dec
+  | mul
+  | div
+  | sqr
+  | alloc
 )+
 ```
