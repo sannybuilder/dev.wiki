@@ -12,7 +12,6 @@ Rules below are valid for Sanny Builder 3.9.
 * `[ ]` - zero or one (optional)
 * `A..Z` - dynamic values (i.e. read from a config file)
 * `#` - comments
-* `:` - constraint (i.e. a subset of predefined identifiers)
 * `<>` - sourced from an external config
 
 ## Base
@@ -36,7 +35,7 @@ identifier := alpha ( alpha | digit )*
 const_name = identifier
 literal_int := digit ( digit )*
 int_constant := literal_int | const_name
-model_name := "#" identifier:model_names
+model_name := "#" identifier # model_names
 label := "@" identifier
 string_long := """ any """
 string_short := "'" any "'"
@@ -45,11 +44,11 @@ string_short := "'" any "'"
 ### Variables
 ```
 var_global := "$" ( digit | alpha  )+ 
-var_adma := "&" literal_int:0..65535
+var_adma := "&" literal_int # 0..65535
 var_local := literal_int "@"
 var_name := var_global | var_local | var_adma | const_name
 var_type_primitive := "int" | "float" | "string" | "longstring"
-var_type := identifier:var_type_primitive | identifier:class_names
+var_type := var_type_primitive | identifier # class_names
 ```
 
 ### Arrays
@@ -82,7 +81,7 @@ var_decl_typed_line := var_type_primitive whitespace typed_var_decl eol
 
 ## [Directives](https://docs.sannybuilder.com/coding/directives)
 ```
-directive_name := ("{$" identifier):directive_names
+directive_name := ("{$" identifier) # directive_names
 directive := directive_name [whitespace any] "}"
 directive_line := directive eol
 ```
