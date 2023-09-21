@@ -1,6 +1,8 @@
 Whitespaces are optional unless specified otherwise. 
 Rules below are valid for Sanny Builder 3.9.
 
+Docs: https://docs.sannybuilder.com/coding/
+
 ## notation 
 * `|` - one of
 * `( )` - group
