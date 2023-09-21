@@ -39,6 +39,9 @@ model_name := "#" identifier # model_names
 label := "@" identifier
 string_long := """ any """
 string_short := "'" any "'"
+float := [ "+" | "-" ] [ literal_int ] "." literal_int
+int := [ "+" | "-" ] literal_int
+number := float | int
 ```
 
 ### Variables
@@ -49,12 +52,9 @@ var_local := literal_int "@"
 var_name := var_global | var_local | var_adma | const_name
 var_type_primitive := "int" | "float" | "string" | "longstring"
 var_type := var_type_primitive | identifier # class_names
-```
-
-### Arrays
-```
 typed_array_element := var_name "(" var_name "," literal_int ( "i" | "f" | "s" | "v" ) ")"
 untyped_array_element := var_name "[" ( var_name | int_constant ) "]"
+variable := var_name | typed_array_element | untyped_array_element
 ```
 
 ## Declarations
@@ -92,6 +92,20 @@ directive_line := directive eol
 hex_number := digit_hex [ digit_hex ] [ "(" int_constant ")" ]
 hex_input := (( hex_number | var_adma | var_global | label | string_long | model_name | directive ) whitespace )+
 hex_block := "hex" eol ( hex_input eol )+ "end" eol
+```
+
+## Built-ins
+
+```
+post_increment := variable "++"
+post_decrement := variable "--"
+inc := "inc(" variable [ "," number ] ")"
+dec := "dec(" variable [ "," number ] ")"
+mul := "mul(" variable [ "," number ] ")"
+div := "div(" variable [ "," number ] ")"
+sqr := "sqr(" variable ")"
+alloc := alloc(" var_global "," literal_int ")"
+random := "random(" ( variable | number ) "," ( variable | number ) ")"
 ```
 
 ## Script
