@@ -59,7 +59,9 @@ untyped_array_element := var_name "[" ( var_name | int_constant ) "]"
 variable := var_name | typed_array_element | untyped_array_element
 ```
 
-## Declarations
+## Blocks
+
+### Declarations
 
 ```
 const_decl := const_name "=" any [ "," const_decl ]
@@ -81,6 +83,24 @@ var_decl_line := "var" whitespace var_decl eol
 var_decl_typed_line := var_type_primitive whitespace typed_var_decl eol
 ```
 
+### [Hex](https://docs.sannybuilder.com/coding/hex..end)
+
+```
+hex_number := digit_hex [ digit_hex ] [ "(" int_constant ")" ]
+hex_input := (( hex_number | var_adma | var_global | label | string_long | model_name | directive ) whitespace )+
+hex_block := "hex" eol ( hex_input eol )+ "end" eol
+```
+
+### Conditions
+
+```
+if_head := "if" [ whitespace ( "and" | "or" | statement ) ] eol
+then := "then" ( whitespace statement | eol )
+else := "else" ( whitespace statement | eol )
+
+if_block := if_head then ( statement )* [ else ( statement )* ] "end" eol
+```
+
 ## [Directives](https://docs.sannybuilder.com/coding/directives)
 ```
 directive_name := ("{$" identifier) # directive_names
@@ -88,13 +108,6 @@ directive := directive_name [whitespace any] "}"
 directive_line := directive eol
 ```
 
-## [Hex](https://docs.sannybuilder.com/coding/hex..end)
-
-```
-hex_number := digit_hex [ digit_hex ] [ "(" int_constant ")" ]
-hex_input := (( hex_number | var_adma | var_global | label | string_long | model_name | directive ) whitespace )+
-hex_block := "hex" eol ( hex_input eol )+ "end" eol
-```
 
 ## Built-ins
 
@@ -110,15 +123,7 @@ alloc_line := alloc(" var_global "," literal_int ")" eol
 random := "random(" ( variable | number ) "," ( variable | number ) ")"
 ```
 
-## Conditions
 
-```
-if_head := "if" [ whitespace ( "and" | "or" | statement ) ] eol
-then := "then" ( whitespace statement | eol )
-else := "else" ( whitespace statement | eol )
-
-if_block := if_head then ( statement )* [ else ( statement )* ] "end" eol
-```
 
 ## Script
 
