@@ -101,10 +101,10 @@ hex_block := "hex" eol ( hex_input eol )+ "end" eol
 ```
 post_increment_line := variable "++" eol
 post_decrement_line := variable "--" eol
-inc_line := "inc(" variable [ "," number ] ")" eol
-dec_line := "dec(" variable [ "," number ] ")" eol
-mul_line := "mul(" variable [ "," number ] ")" eol
-div_line := "div(" variable [ "," number ] ")" eol
+inc_line := "inc(" variable [ "," ( number | variable ) ] ")" eol
+dec_line := "dec(" variable [ "," ( number | variable ) ] ")" eol
+mul_line := "mul(" variable [ "," ( number | variable ) ] ")" eol
+div_line := "div(" variable [ "," ( number | variable ) ] ")" eol
 sqr_line := "sqr(" variable ")" eol
 alloc_line := alloc(" var_global "," literal_int ")" eol
 random := "random(" ( variable | number ) "," ( variable | number ) ")"
