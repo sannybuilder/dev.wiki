@@ -49,14 +49,14 @@ number := float | int
 ### Variables
 ```
 var_global := "$" ( digit | alpha  )+ 
+var_global_indexed := var_global "[" int_constant "]"
 var_adma := "&" literal_int # 0..65535
 var_local := literal_int "@"
 var_name := var_global | var_local | var_adma | const_name
 var_type_primitive := "int" | "float" | "string" | "longstring"
 var_type := var_type_primitive | identifier # class_names
-array_index := var_name | var_global "[" int_constant "]"
-typed_array_element := var_name "(" array_index "," literal_int ( "i" | "f" | "s" | "v" ) ")"
-untyped_array_element := var_name "[" ( array_index | int_constant ) "]"
+typed_array_element := var_name "(" ( var_name | var_global_indexed ) "," literal_int ( "i" | "f" | "s" | "v" ) ")"
+untyped_array_element := var_name "[" ( var_name | var_global_indexed | int_constant ) "]"
 variable := var_name | typed_array_element | untyped_array_element
 ```
 
@@ -88,7 +88,7 @@ var_decl_typed_line := var_type_primitive whitespace typed_var_decl eol
 
 ```
 hex_number := digit_hex [ digit_hex ] [ "(" int_constant ")" ]
-hex_input := (( hex_number | var_adma | var_global | label | string_long | model_name | directive ) whitespace )+
+hex_input := (( hex_number | var_adma | var_global | var_global_indexed | label | string_long | model_name | directive ) whitespace )+
 hex_block := "hex" eol ( hex_input eol )+ "end" eol
 ```
 
@@ -120,7 +120,7 @@ dec_line := "dec(" variable [ "," ( number | variable ) ] ")" eol
 mul_line := "mul(" variable [ "," ( number | variable ) ] ")" eol
 div_line := "div(" variable [ "," ( number | variable ) ] ")" eol
 sqr_line := "sqr(" variable ")" eol
-alloc_line := alloc(" var_global "," literal_int ")" eol
+alloc_line := alloc(" ( var_global | var_global_indexed ) "," literal_int ")" eol
 random := "random(" ( variable | number ) "," ( variable | number ) ")"
 ```
 
