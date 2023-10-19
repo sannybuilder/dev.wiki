@@ -48,11 +48,10 @@ number := float | int
 
 ### Variables
 ```
-var_global := "$" ( digit | alpha  )+ 
-var_adma := "&" literal_int # 0..65535
-var_global_indexed := ( var_global | var_adma ) "[" int_constant "]"
+var_global := ( "$" ( digit | alpha  )+ |  "&" literal_int # 0..65535 )
+var_global_indexed := var_global "[" int_constant "]"
 var_local := literal_int "@"
-var_name := var_global | var_local | var_adma | const_name
+var_name := var_global | var_local | const_name
 var_type_primitive := "int" | "float" | "string" | "longstring"
 var_type := var_type_primitive | identifier # class_names
 typed_array_element := var_name "(" ( var_name | var_global_indexed ) "," literal_int ( "i" | "f" | "s" | "v" ) ")"
@@ -88,7 +87,7 @@ var_decl_typed_line := var_type_primitive whitespace typed_var_decl eol
 
 ```
 hex_number := digit_hex [ digit_hex ] [ "(" int_constant ")" ]
-hex_input := (( hex_number | var_adma | var_global | var_global_indexed | label | string_long | model_name | directive ) whitespace )+
+hex_input := (( hex_number | var_global | var_global_indexed | label | string_long | model_name | directive ) whitespace )+
 hex_block := "hex" eol ( hex_input eol )+ "end" eol
 ```
 
