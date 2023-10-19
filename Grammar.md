@@ -54,8 +54,9 @@ var_local := literal_int "@"
 var_name := var_global | var_local | var_adma | const_name
 var_type_primitive := "int" | "float" | "string" | "longstring"
 var_type := var_type_primitive | identifier # class_names
-typed_array_element := var_name "(" var_name "," literal_int ( "i" | "f" | "s" | "v" ) ")"
-untyped_array_element := var_name "[" ( var_name | int_constant ) "]"
+array_index := var_name | var_global "[" int_constant "]"
+typed_array_element := var_name "(" array_index "," literal_int ( "i" | "f" | "s" | "v" ) ")"
+untyped_array_element := var_name "[" ( array_index | int_constant ) "]"
 variable := var_name | typed_array_element | untyped_array_element
 ```
 
