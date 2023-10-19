@@ -49,8 +49,8 @@ number := float | int
 ### Variables
 ```
 var_global := "$" ( digit | alpha  )+ 
-var_global_indexed := var_global "[" int_constant "]"
 var_adma := "&" literal_int # 0..65535
+var_global_indexed := ( var_global | var_adma ) "[" int_constant "]"
 var_local := literal_int "@"
 var_name := var_global | var_local | var_adma | const_name
 var_type_primitive := "int" | "float" | "string" | "longstring"
