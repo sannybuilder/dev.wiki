@@ -42,7 +42,7 @@ label := "@" identifier
 string_long := """ any """
 string_short := "'" any "'"
 e_notation := ( "E | "e" ) [ ( "+" | "-" ) ] literal_int
-float := [ "+" | "-" ] ( [ literal_int ] "." literal_int [ e_notation ] ) | literal_int e_notation )
+float := [ "+" | "-" ] ( [ literal_int ] "." literal_int [ e_notation ] | literal_int e_notation )
 int := [ "+" | "-" ] literal_int
 number := float | int
 ```
