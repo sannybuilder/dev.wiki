@@ -37,14 +37,14 @@ identifier := alpha ( alpha | digit )*
 const_name = identifier
 literal_int := ( digit )+
 literal_int_hex := ( "0x" | "0X" ) ( digit_hex )+
-int_constant := literal_int | literal_int_hex | const_name
+int := [ "+" | "-" ] ( literal_int | literal_int_hex )
+int_constant := int | const_name
 model_name := "#" identifier # model_names
 label := "@" identifier
 string_long := """ any """
 string_short := "'" any "'"
 e_notation := ( "E | "e" ) [ ( "+" | "-" ) ] literal_int
 float := [ "+" | "-" ] ( [ literal_int ] "." literal_int [ e_notation ] | literal_int e_notation )
-int := [ "+" | "-" ] ( literal_int | literal_int_hex )
 number := float | int
 ```
 
@@ -58,8 +58,8 @@ var_name := var_global | var_local | const_name
 var_type_primitive := "int" | "float" | "string" | "longstring"
 var_type := var_type_primitive | identifier # class_names
 typed_array_element := var_name "(" ( var_name | var_global_indexed | var_local_indexed ) "," literal_int ( "i" | "f" | "s" | "v" ) ")"
-untyped_array_element := var_name "[" ( var_name | var_global_indexed | var_local_indexed | int_constant ) "]"
-variable := var_name | typed_array_element | untyped_array_element
+untyped_array_element := var_name "[" ( var_name | var_global_indexed | var_local_indexed ) "]"
+variable := var_name | typed_array_element | untyped_array_element | var_global_indexed | var_local_indexed
 ```
 
 ## Blocks
