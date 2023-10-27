@@ -50,7 +50,7 @@ number := float | int
 
 ### Variables
 ```
-var_global := ( "$" ( digit | alpha  )+ |  "&" literal_int # 0..65535 )
+var_global := ( "$" ( digit | alpha  )+ |  "&" int # 0..65535 )
 var_global_indexed := var_global "[" int_constant "]"
 var_local := int "@"
 var_local_indexed := var_local "[" int_constant "]"
