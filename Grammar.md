@@ -122,7 +122,7 @@ dec_line := "dec(" variable [ "," ( number | variable ) ] ")" eol
 mul_line := "mul(" variable [ "," ( number | variable ) ] ")" eol
 div_line := "div(" variable [ "," ( number | variable ) ] ")" eol
 sqr_line := "sqr(" variable ")" eol
-alloc_line := alloc(" ( var_global | var_global_indexed ) "," literal_int ")" eol
+alloc_line := alloc(" ( var_global | var_global_indexed ) "," int ")" eol
 random := "random(" ( variable | number ) "," ( variable | number ) ")"
 ```
 
