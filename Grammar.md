@@ -1,5 +1,5 @@
 Whitespaces are optional unless specified otherwise. 
-Rules below are valid for Sanny Builder 3.9.
+Rules below are valid for Sanny Builder 3.9+
 
 Docs: https://docs.sannybuilder.com/coding/
 
@@ -35,15 +35,16 @@ model_names = <*.ide>
 ```
 identifier := alpha ( alpha | digit )*
 const_name = identifier
-literal_int := digit ( digit )*
-int_constant := literal_int | const_name
+literal_int := ( digit )+
+literal_int_hex := ( "0x" | "0X" ) ( digit_hex )+
+int_constant := literal_int | literal_int_hex | const_name
 model_name := "#" identifier # model_names
 label := "@" identifier
 string_long := """ any """
 string_short := "'" any "'"
 e_notation := ( "E | "e" ) [ ( "+" | "-" ) ] literal_int
 float := [ "+" | "-" ] ( [ literal_int ] "." literal_int [ e_notation ] | literal_int e_notation )
-int := [ "+" | "-" ] literal_int
+int := [ "+" | "-" ] ( literal_int | literal_int_hex )
 number := float | int
 ```
 
