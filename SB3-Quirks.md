@@ -7,7 +7,7 @@ Player.CanMove($PLAYER_CHAR, False)
 Player.CanMove($PLAYER_CHAR) = False
 ```
 
-- string literals don't support escape sequences ("\t" compiles as "\t").
+- string literals in commands don't support escape sequences ("\t" compiles as "\t"), but strings inside `hex..end` do
 
 - opcode 00d6: can be compiled without arguments
 
