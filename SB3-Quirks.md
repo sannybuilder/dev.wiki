@@ -15,4 +15,11 @@ Player.CanMove($PLAYER_CHAR) = False
 
 - hardcoded indexes in opcodes 05B6, 0A66, 0A67, 0A68, 0A6E
 
+```
+05B6: 1 // index in debug.bin
+```
+
 - anonymous enums in classes
+```
+0@ = Actor.Create(Fireman, 0, 0, 0, 0)
+```
