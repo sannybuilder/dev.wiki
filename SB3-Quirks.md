@@ -7,11 +7,11 @@ Player.CanMove($PLAYER_CHAR, False)
 Player.CanMove($PLAYER_CHAR) = False
 ```
 
-- string literals in commands don't support escape sequences ("\t" compiles as "\t"), but strings inside `hex..end` do
+- string literals in commands don't support escape sequences ("\t" compiles as "\t"), but strings inside `hex..end` do (preserved under SB3_COMPAT)
 
 - opcode 00d6: can be compiled without arguments
 
-- second argument in Alloc command is optional and 0 by default
+- second argument in Alloc command is optional and 0 by default (preserved under SB3_COMPAT)
 
 - hardcoded indexes in opcodes 05B6, 0A66, 0A67, 0A68, 0A6E
 
