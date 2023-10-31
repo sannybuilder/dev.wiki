@@ -13,7 +13,7 @@ Player.CanMove($PLAYER_CHAR) = False
 
 - second argument in Alloc command is optional and 0 by default (preserved under SB3_COMPAT)
 
-- hardcoded indexes in opcodes 05B6, 0A66, 0A67, 0A68, 0A6E
+- hardcoded indexes in opcodes 05B6, 0A66, 0A67, 0A68, 0A6E (preserved under SB3_COMPAT)
 
 ```
 05B6: 1 // index in debug.bin
