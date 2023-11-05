@@ -37,7 +37,8 @@ identifier := alpha ( alpha | digit )*
 const_name = identifier
 literal_int := ( digit )+
 literal_int_hex := ( "0x" | "0X" ) ( digit_hex )+
-int := [ "+" | "-" ] ( literal_int | literal_int_hex )
+literal_int_bin := ( "0b" | "0b" ) ( '0' | '1' )+
+int := [ "+" | "-" ] ( literal_int | literal_int_hex | literal_int_bin )
 int_constant := int | const_name
 model_name := "#" identifier # model_names
 label := "@" identifier
@@ -149,5 +150,5 @@ statement := (
   | alloc_line
   | if_block
 )
-body := (statement)+
+script := (statement)+
 ```
