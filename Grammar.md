@@ -53,14 +53,18 @@ number := float | int
 ```
 var_global := ( "$" ( digit | alpha  )+ |  "&" int # 0..65535 )
 var_global_indexed := var_global "[" int_constant "]"
+var_global_string = ( "s$" | "v$" ) ( digit | alpha  )+
+var_global_string_indexed = var_global_string "[" int_constant "]"
 var_local := int "@"
 var_local_indexed := var_local "[" int_constant "]"
+var_local_string = int ( "@s" | "@v" )
+var_local_string_indexed = var_local_string "[" int_constant "]"
 var_name := var_global | var_local | const_name
 var_type_primitive := "int" | "float" | "string" | "longstring"
 var_type := var_type_primitive | identifier # class_names
 typed_array_element := var_name "(" ( var_name | var_global_indexed | var_local_indexed ) "," literal_int ( "i" | "f" | "s" | "v" ) ")"
 untyped_array_element := var_name "[" ( var_name | var_global_indexed | var_local_indexed ) "]"
-variable := var_name | typed_array_element | untyped_array_element | var_global_indexed | var_local_indexed
+variable := var_name | typed_array_element | untyped_array_element | var_global_indexed | var_local_indexed | var_global_string | var_global_string_indexed | var_local_string | var_local_string_indexed
 ```
 
 ## Blocks
