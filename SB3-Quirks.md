@@ -23,3 +23,9 @@ Player.CanMove($PLAYER_CHAR) = False
 ```
 0@ = Actor.Create(Fireman, 0, 0, 0, 0)
 ```
+
+- decompiler respects arbitrary param order defined in SCM.INI which produces weird class syntax (preserved under SB3_COMPAT)
+
+```
+0@ = Text.ScanString("", "%d", 1@, 2@) // here 1@ and 2@ are outputs, not inputs, but you won't tell this by reading the line
+```
