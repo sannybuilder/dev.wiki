@@ -1,7 +1,7 @@
 - getters/setters can be used in two ways, using `prop=val` or `val=prop` syntax or alternatively as a function call:
 ```
 Player.Create($PLAYER_CHAR, 0,0,0,0)
-$PLAYER_CHAR = Player.Create(0,0,0,0,$PLAYER_CHAR)
+$PLAYER_CHAR = Player.Create(0,0,0,0)
 
 Player.CanMove($PLAYER_CHAR, False)
 Player.CanMove($PLAYER_CHAR) = False
