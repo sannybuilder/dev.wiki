@@ -68,7 +68,7 @@ n       DWORD     variable index
 ```
 
 ### Flag Subsection
-This section contains various DWORD numbers used to toggle different Sanny options.
+This section contains packed bitflags used to toggle different Sanny options.
 ```
 OFFSET  TYPE    DESCRIPTION
 0000    DWORD   the target game for the disassembler
@@ -78,12 +78,14 @@ OFFSET  TYPE    DESCRIPTION
 8 = LCS
 16 = VCS
 32 = SA Mobile
-0004    DWORD   custom AAA script flag (a replacement for the AAA Subsection)
-0008    DWORD   is headerless script flag (a replacement for the E subsection).
+512 = custom AAA script flag (a replacement for the AAA Subsection)
+1024 = is headerless script flag (a replacement for the E subsection)
+2048 = include source code
 ```
 ### SRC Subsection
 This section stores the unmodified source code used as is by the disassembler.
 ```
 OFFSET  TYPE      DESCRIPTION
-0000    CHAR[n]   a null-terminated string representing the source code of the script
+0000    DWORD     source size (n)
+0004    CHAR[n]   a null-terminated string representing the source code of the script
 ```
